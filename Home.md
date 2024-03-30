@@ -1,7 +1,11 @@
 Nombre del Proyecto: Dat@-Wabe
-Participante: Ahumada María Celeste
 
-Forma de Trabajo:
+PARTICIPANTES
+* Product Owner: Piombo Cecilia.
+* Scrum Master: María Celeste Ahumada.
+* Developers Teams: María Celeste Ahumada 
+
+FORMA DE TRABAJO
  * A partir de las issues, el participante se asignara la tarea a resolver. 
 
  * Diariamente en Dayli se completa en discussions las tareas que el participante va a realizar: [Dayli] 
