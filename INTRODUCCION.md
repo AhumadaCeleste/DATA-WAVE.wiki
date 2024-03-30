@@ -1,0 +1,4 @@
+Este documento constituye la Especificación de Requisitos de Software (ERS) para el desarrollo de una aplicación, con el propósito de proporcionar una descripción detallada de los requisitos del software DAT@-WAVE. Este proyecto está diseñado para brindar a las autoridades educativas de nivel ministerial una visión clara y detallada de los datos de retención estudiantil a través de las cohortes, así como información global relevante sobre los institutos y su personal. El principal objetivo del software es permitir una exploración intuitiva y eficiente de datos clave, facilitando la toma de decisiones informadas y estratégicas en la gestión a través de un acceso integral a la información.
+
+Esta especificación se ha estructurado siguiendo las directrices del estándar IEEE, que es una práctica recomendada para las Especificaciones de Requisitos de Software ANSI/IEEE 830, 1998.
+
