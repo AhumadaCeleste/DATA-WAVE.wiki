@@ -1,0 +1,30 @@
+
+A raíz de una necesidad frecuente en mi actividad laboral es que pienso el presente proyecto como una herramienta que al completar pueda implementar para facilitar la generación de reporte los cuales usualmente se solicitan con poco tiempo de anticipación y que a la actualidad se generan de modo anticuado, con el uso de planillas excel que implican la construcción de planillas y en ocasión se generan errores.
+Es cotidiana la solictud de datos por parte de autoridades a nivel ministerial que contribuyan a la toma de desiciones.
+
+Tipo de elicitación:_ Análisis de Documentación Existente_
+                     Se efectua una revisión profunda de los informes elevados a fin de observar la información que suele ser requerida.
+De esta desprende:
+* Cantidad de Institutos.
+* Informar cantidad de SEDES, ANEXOS, EXTENCIONES ÁULICAS.
+* Cantidad de Institutos por Departamentos.
+* Cantidad de Tecnicaturas vigentes por ciclo.
+* Matricula total (todos los Institutos)
+* Matricula total por Instituto
+* Matruicula total por Tecnicatura (todos los Institutos)
+* Matricula total de todos los 1°, 2° y 3° año. 
+* Porcentaje de retencion de estudiantes de cada año (abril contra julio, julio contra diciembre). 
+  Ej: 1° año, matricula de abril se concidera inicial. Se compara contra matricula media( julio), y luego, la matricula media contra la matricula dinal 
+  de Diciembre  
+* Total de egresados.
+* Rendimiento de cochorte: compara ingresantes de 1° año con Egresados de cada tecnicatura por Instituto de ingresantes contra egersados.
+
+Dado a que estaran cargados los Intitutos, con localidad, departamento, oferta academica sería de mucha utilidad contar con la informacion propia del establecimiento, como Codigo de Empresa (EE), cue, domicilio, telefono. y a futuro con añadir la planta funcional.
+
+
+
+
+
+
+
+ 
