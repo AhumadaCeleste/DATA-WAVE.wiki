@@ -1,4 +1,6 @@
-Nombre del Proyecto: Dat@-Wabe
+DAT@-WAVE se concibe como una herramienta ágil e intuitiva para la generación de reportes, la cual proporciona herramientas objetivas que permiten a las autoridades educativas abordar y comprender los desafíos actuales de la educación, facilitando la toma de decisiones informadas.
+
+El software se desarrolla siguiendo las directrices del estándar IEEE 830, que establece los requisitos de software para garantizar su comprensión, medición y verificación a lo largo de todo el ciclo de vida del producto."
 
 PARTICIPANTES
 * Product Owner: Piombo Cecilia.
