@@ -1,1 +1,1 @@
-![hola](file:///C:/Users/Usuario/AppData/Local/Temp/Rar$EX02.125/Hoja1.html)
+[Ventajas e inconvenientes - Hoja1.pdf](https://github.com/AhumadaCeleste/DATA/files/14839560/Ventajas.e.inconvenientes.-.Hoja1.pdf)
