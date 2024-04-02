@@ -2,12 +2,12 @@ DAT@-WAVE se concibe como una herramienta ágil e intuitiva para la generación 
 
 El software se desarrolla siguiendo las directrices del estándar IEEE 830, que establece los requisitos de software para garantizar su comprensión, medición y verificación a lo largo de todo el ciclo de vida del producto."
 
-PARTICIPANTES
+## PARTICIPANTES
 * Product Owner: Piombo Cecilia.
 * Scrum Master: María Celeste Ahumada.
 * Developers Teams: María Celeste Ahumada 
 
-FORMA DE TRABAJO
+## FORMA DE TRABAJO
  * A partir de las issues, el participante se asignara la tarea a resolver. 
 
  * Diariamente en Dayli se completa en discussions las tareas que el participante va a realizar: [Dayli] 
