@@ -96,8 +96,6 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 
 # Casos de uso.
 
-## Rol Administrativo:
+## Rol Usuario.
 
-![CU Agregar Instituto](https://github.com/AhumadaCeleste/DATA/assets/106411071/09f19109-e2ed-4cd7-9506-263802fc10aa)
-
-
+![Caso de uso Usuario](https://github.com/AhumadaCeleste/DATA/assets/106411071/52089bdb-6fee-4e31-84b1-90a296c6b516)
