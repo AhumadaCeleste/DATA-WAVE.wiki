@@ -1,6 +1,8 @@
-DAT@-WAVE se concibe como una herramienta ágil e intuitiva para la generación de reportes, la cual proporciona herramientas objetivas que permiten a las autoridades educativas abordar y comprender los desafíos actuales de la educación, facilitando la toma de decisiones informadas.
+DAT@-WAVE se concibe como una herramienta ágil e intuitiva para la generación de reportes, que proporciona a las autoridades educativas herramientas objetivas para abordar y comprender los desafíos actuales de la educación, facilitando así la toma de decisiones informadas.
+Su Proposito es brindar a las autoridades educativas de nivel ministerial una visión clara y detallada de los datos de retención estudiantil a través de el avance del ciclo lectivo, y cohortes, (en su primera parte), así como información global relevante sobre los institutos y su personal, (segunda parte).
 
-El software se desarrolla siguiendo las directrices del estándar IEEE 830, que establece los requisitos de software para garantizar su comprensión, medición y verificación a lo largo de todo el ciclo de vida del producto."
+El software se desarrolla siguiendo las directrices del estándar IEEE 830, que establece los requisitos de software para garantizar su comprensión, medición y verificación a lo largo de todo el ciclo de vida del producto.
+
 
 ## PARTICIPANTES
 * Product Owner: Pablo Arona / Piombo Cecilia.
