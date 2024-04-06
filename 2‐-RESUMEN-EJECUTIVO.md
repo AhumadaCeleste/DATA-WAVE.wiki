@@ -2,9 +2,7 @@
 ***
 Con DAT@-WAVE, las autoridades educativas podrán generar diversos informes de interés que contribuyan a la toma de decisiones para promover el éxito y rendimiento de las cohortes. Esta herramienta proporcionará una carga eficiente de información para los roles administrativos, lo que facilitará la implementación de políticas educativas que enriquezcan la educación y promuevan el mejor aprovechamiento de los recursos disponibles. DAT@-WAVE se convertirá en una herramienta fundamental en la toma de decisiones para mejorar la educación y el rendimiento estudiantil.
 
-Podrán generar reportes que indiquen la cantidad de institutos, discriminando entre sedes, anexos y extensiones áulicas, así como la cantidad de ofertas por ciclo lectivo, matrícula total integrando todos los institutos y ofertas, matrícula total por instituto y discriminando el total de estudiantes por cada una de las ofertas. También podrán obtener reportes que muestren la tasa de retención de estudiantes comparando cada año con la matrícula cargada en el inicio del ciclo (abril), con la media (julio) y la final (diciembre), así como el rendimiento de la misma comparando la matrícula inicial (abril) contra la final (diciembre). Además, tendrán la posibilidad de tomar la matrícula media de 1° año y compararla con el total de egresados de la misma cohorte para calcular el porcentaje de rendimiento de la misma.
-
-La integración con tecnología de vanguardia permitirá enviar reportes y obtener sugerencias sobre medidas a implementar para mejorar el rendimiento en las tasas de retención de estudiantes.
+Podrán generar reportes que indiquen la cantidad de institutos, discriminando entre sedes, anexos y extensiones áulicas, así como la cantidad de ofertas por ciclo lectivo, matrícula total integrando todos los institutos y ofertas, matrícula total por instituto y discriminando el total de estudiantes por cada una de las ofertas. También podrán obtener reportes que muestren la tasa de retención de estudiantes comparando cada año con la matrícula cargada en el inicio del ciclo del mes de abril (Matricula Inicial), con la media del mes de julio (Matricula Media) y la del mes de diciembre (Matricula Final), así como el rendimiento de la misma comparando la matrícula inicial (abril) contra la final (diciembre). Además, tendrán la posibilidad de tomar la matrícula media de 1° año y compararla con el total de egresados de la misma cohorte para calcular el porcentaje de rendimiento de la misma.
 
 Con la integración de la API de WhatsApp, los usuarios de DAT@-WAVE pueden compartir los reportes generados de forma rápida y sencilla. Estos reportes están en formato PDF, lo que garantiza que la información contenida en ellos no pueda ser modificada, asegurando su integridad y fiabilidad.
 
@@ -26,10 +24,14 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 3- Se debe poder vincular los planes de estudios que son oferta propia de la institución con el instituto.
 
 4- Cada oferta institucional indicará si la misma corresponde al 1°, 2°, o 3° año.
-5- Debe poder cargar en cada año del punto 4, MI (matricula inicial), MM (maticula media), y MF (matrucula final), así como egresados y poder indicar la cantidad de estudiantes que aun disponendel periodo de 7 turnos consecutivos para poder egresar.
+
+5- Debe poder cargar en cada año del punto 4, MI (matricula inicial), MM (maticula media), y MF (matrucula final), así como egresados y poder indicar la cantidad de estudiantes que aun disponen del periodo de 7 turnos consecutivos para poder egresar.
+
 6- Debe poder modificar la carga, informando el motivo de la modificación y fecha, por si rol roles proximos tuvieran reportes previos a ese cambio.
 
+
 ## Del Rol Inspector - Director: 
+
 1- Generación de reporte "Total Institutos": Mostrara el numero total de Institutos incluyendo "Sedes", "Anexos" y "Extensiones áulicas" con un listado 
    de los contabilizados en el mismo.
 
@@ -63,20 +65,24 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 12- Generación de reporte "Rendimiento de cohorte": Mostrara el porcentajes de estudiantes que se concerban luego de compara la matricula de 
     estudiantes inicial de 1° año (abril), con la final de 3° año (diciembre). Al cargar este dato se podra incoorporar un campo que especifique la 
     cantidad de estudiantes que aun cuentan con la posibilidad de rendir en los proximos correspondientes siete turnos, que se permite, para que el 
-    estudiante finalmente egrese. Esto arrojara informacion relevante sobre si lo estudiantes concluyen en tiempo esperado sus estudios o no. También informara si la cohorte es de apertura: a termino o Permanente.
+    estudiante finalmente egrese. Esto arrojara informacion relevante sobre si lo estudiantes concluyen en tiempo esperado sus estudios o no. También 
+    informara si la cohorte es de apertura: a termino o Permanente.
  
-13- Cada reporte debe informar al usuario si los datos sufrieron alguna modificación y la causa de ello.
-    Posibilidad de enviar los datos de un reporte, para que mediante intelicencia artificial sugiera politicas a implementar a fin de mejorar las tasas 
-    de rendimiento de los ciclos o cohortes.
-
 14- Cada reporte debe contar con un membrete de la fecha y hora en el que el mismo fue emitido.  
 
 15- Cada reporte generado debe poder exportarse en formato PDF para segurar su imposibilidad de modificaciones.
 
 16- Los reportes formato PDF, deben poder compartirse con colegas mediante la API de whatsApp.
-(habia pensado como medida de seguridad que verifique si el contacto al que se comparte esta resgitrado en sistema)
+    (habia pensado como medida de seguridad que verifique si el contacto al que se comparte esta resgitrado en sistema)
 
-17- Cada reporte generado debe poder arrojar valores que recepte un a intelicencia artificial y sugiera politicas para mejorar los  indicadores. 
+17- Cada reporte generado contara con la posibilidad de enviarse, para que mediante intelicencia artificial sugiera politicas a implementar a 
+    fin de mejorar las tasas y rendimiento de los ciclos o cohortes.
+
+## Previstos en caso de alcanzar disponer de tiempo en el sprint final: 
+    -Cada reporte debe informar al usuario si los datos sufrieron alguna modificación y la causa de ello.
+    Posibilidad de enviar los datos de un reporte, para que mediante intelicencia artificial sugiera politicas a implementar a fin de mejorar las tasas 
+    de rendimiento de los ciclos o cohortes.
+
 
 # Actores de App.
 
