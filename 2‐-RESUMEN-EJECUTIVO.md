@@ -73,10 +73,11 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 15- Cada reporte generado debe poder exportarse en formato PDF para segurar su imposibilidad de modificaciones.
 
 16- Los reportes formato PDF, deben poder compartirse con colegas mediante la API de whatsApp.
-    (habia pensado como medida de seguridad que verifique si el contacto al que se comparte esta resgitrado en sistema)
+    (habia pensado como medida de seguridad que verifique si el contacto al que se comparte esta registrado en sistema), contando coi nformacion del 
+     usuario, fecha y hora en el que fue generado.
 
 17- Cada reporte generado contara con la posibilidad de enviarse, para que mediante intelicencia artificial sugiera politicas a implementar a 
-    fin de mejorar las tasas y rendimiento de los ciclos o cohortes.
+    fin de mejorar las tasas y rendimiento de los ciclos o cohortes. Este se enviara mediante formato CSV.
 
 ## Previstos en caso de alcanzar disponer de tiempo en el sprint final: 
     -Cada reporte debe informar al usuario si los datos sufrieron alguna modificación y la causa de ello.
