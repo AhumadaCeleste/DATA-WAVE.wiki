@@ -3,7 +3,7 @@ DAT@-WAVE se concibe como una herramienta ágil e intuitiva para la generación 
 El software se desarrolla siguiendo las directrices del estándar IEEE 830, que establece los requisitos de software para garantizar su comprensión, medición y verificación a lo largo de todo el ciclo de vida del producto."
 
 ## PARTICIPANTES
-* Product Owner: Piombo Cecilia.
+* Product Owner: Pablo Arona / Piombo Cecilia.
 * Scrum Master: María Celeste Ahumada.
 * Developers Teams: María Celeste Ahumada 
 
