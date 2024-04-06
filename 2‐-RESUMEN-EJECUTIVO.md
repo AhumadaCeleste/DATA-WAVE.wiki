@@ -83,3 +83,8 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 ![Rol Administrativo](https://github.com/AhumadaCeleste/DATA/assets/106411071/093d5811-a899-4838-82dd-6236467da442)
 
 ![Rol Inspector, Director ](https://github.com/AhumadaCeleste/DATA/assets/106411071/562bd928-4c2d-4836-bfe0-fb0c45211b79)
+
+# Casos de uso.
+Rol Administrativo:
+
+![Administrativo](https://github.com/AhumadaCeleste/DATA/assets/106411071/ab51485c-a573-415b-b189-0b48da7353f0)
