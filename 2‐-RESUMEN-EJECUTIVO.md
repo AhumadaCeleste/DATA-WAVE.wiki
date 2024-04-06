@@ -1,12 +1,19 @@
-Con DAT@-WAVE, las autoridades educativas podrán generar informes detallados sobre la retención estudiantil a lo largo del ciclo lectivo, y las cohortes, generar reportes que indiquen la cantidad de Institutos, discriminando entre sedes, anexos y extenciones áulicas. Acceder a la cantidad de matricula total por ciclo, matricula total del 1°, 2° y 3° año, cantidad de ofertas, afertas por departamento, total de egresados por ciclo, acceder a información relevante sobre institutos y personal educativo (segunda parte). Esto permitira explorar de manera eficiente datos clave para identificar tendencias y patrones importantes. Esto facilitará la toma de decisiones estratégicas en la gestión educativa, mejorando la eficacia y eficiencia de las políticas educativas.
+Con DAT@-WAVE, las autoridades educativas podrán generar diversos informes de interés que contribuyan a la toma de decisiones para promover el éxito y rendimiento de las cohortes. Podrán generar reportes que indiquen la cantidad de institutos, discriminando entre sedes, anexos y extensiones áulicas, así como la cantidad de ofertas por ciclo lectivo, matrícula total integrando todos los institutos y ofertas, matrícula total por instituto y discriminando el total de estudiantes por cada una de las ofertas. También podrán obtener reportes que muestren la tasa de retención de estudiantes comparando cada año con la matrícula cargada en el inicio del ciclo (abril), con la media (julio) y la final (diciembre), así como el rendimiento de la misma comparando la matrícula inicial (abril) contra la final (diciembre). Además, tendrán la posibilidad de tomar la matrícula media de 1° año y compararla con el total de egresados de la misma cohorte para calcular el porcentaje de rendimiento de la misma.
 
-DAT@-WAVE ofrece un acceso integral a la información, permitiendo a las autoridades educativas acceder a datos relevantes en cualquier momento y desde cualquier lugar. Con esta herramienta, las autoridades educativas podrán gestionar y hacer seguimiento de los programas educativos de manera más efectiva, mejorando así la calidad de la educación.
+La integración con tecnología de vanguardia permitirá enviar reportes y obtener sugerencias sobre medidas a implementar para mejorar el rendimiento en las tasas de retención de estudiantes.
 
-Funcionalidades de DAT@-WAVE
+Con la integración de la API de WhatsApp, los usuarios de DAT@-WAVE pueden compartir los reportes generados de forma rápida y sencilla. Estos reportes están en formato PDF, lo que garantiza que la información contenida en ellos no pueda ser modificada, asegurando su integridad y fiabilidad.
+
+Por otro lado, la integración de inteligencia artificial permite a DAT@-WAVE analizar los datos de retención estudiantil y ofrecer sugerencias de políticas específicas para mantener y mejorar la tasa de retención de estudiantes.
+
+Estas nuevas funcionalidades fortalecen aún más la capacidad de DAT@-WAVE para ofrecer una gestión educativa eficiente y efectiva, mejorando la calidad de la educación y el éxito de los estudiantes.
+
+Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elemental en la toma de decisiones para implementar políticas que enriquezcan la educación y promuevan el mejor aprovechamiento de los recursos puestos a disposición para lograrlo.
+
+
+## Funcionalidades de DAT@-WAVE
 
 Generación de reporte "Total Institutos": Mostrara el numero total de Institutos incluyendo "Sedes", "Anexos" y "Extensiones áulicas" con un listado de los contabilizados en el mismo.
-
-Generación de reporte "Total Institutos":  Mostrara el numero total de Institutos sedes, anexos más extenciones áulicas con el listado de las contabilizadas.
 
 Generación de reporte "Total institutos Sedes": Mostrara el numero total de Institutos sedes, con un listado de los contabilizados en el mismo.
 
@@ -24,22 +31,18 @@ Generación de reporte "Tasa de retención inicial": Mostrara el porcentajes de 
 
 Generación de reporte "Tasa de retención final": Mostrara el porcentajes de estudiantes que se concerban. Esto tomara como parametros matricula de 1° año media (matricula de julio) y la comparara con la matricula de 1° año matricula final (matricula de diciembre). Lo mismo con 2° y 3° año.
 
-Generación de reporte "rendimiento de ciclo": Mostrara el porcentajes de estudiantes que se concerban. Esto tomara como parametros matricula de 1° año inicial (matricula de abril) y la comparara con la matricula de 1° año matricula final (matricula de diciembre). Lo mismo con 2° y 3° año.
+Generación de reporte "Rendimiento de ciclo": Mostrara el porcentajes de estudiantes que se concerban. Esto tomara como parametros matricula de 1° año inicial (matricula de abril) y la comparara con la matricula de 1° año matricula final (matricula de diciembre). Lo mismo con 2° y 3° año.
 
-Generación de reporte "rendimiento de cohorte": Mostrara el porcentajes de estudiantes que se concerban
+Generación de reporte "Egresados": Mostrara la cantidad de egresados por cohorte de cada tecnicatura ofrecida en un Instituto. 
+
+Generación de reporte "Rendimiento de cohorte": Mostrara el porcentajes de estudiantes que se concerban luego de compara la matricula de estudiantes inicial de 1° año (abril), con la final de 3° año (diciembre). Al cargar este dato se podra incoorporar un campo que especifique la cantidad de estudiantes que aun cuentan con la posibilidad de rendir en los proximos correspondientes siete turnos, que se permite, para que el estudiante finalmente egrese. Esto arrojara informacion relevante sobre si lo estudiantes concluyen en tiempo esperado sus estudios o no. 
+
+Posibilidad de enviar los datos de un reporte, para que mediante intelicencia artificial sugiera politicas a implementar a fin de mejorar las tasas de rendimiento de los ciclos o cohortes  
+
+Generación de de PDF, de los reportes generados para compartir mediante la Aplicación de WhatsApp.
+
+Todas estas funcionalidades harán de DAT@-wABE una herramienta funcional y elemntal en la toma de decisiones para implementar politicas que enriquezcan la educasión y promueban el mejor provechamiento de los recursos puestos a disposición para logralo. 
+   
 
 
 
-
-:::::::::::::::::::::::::::::::::::::::
-
-
-Generación de informes detallados: DAT@-WAVE permitirá a las autoridades educativas generar informes detallados sobre la retención estudiantil a lo largo de las cohortes. Estos informes proporcionarán una visión clara y detallada de los datos, facilitando la toma de decisiones informadas.
-
-Acceso a información relevante: La aplicación proporcionará acceso a información relevante sobre institutos y personal educativo. Esto permitirá a las autoridades educativas tener una visión global de la situación educativa y tomar decisiones estratégicas basadas en datos concretos.
-
-Exploración eficiente de datos clave: DAT@-WAVE facilitará la exploración eficiente de datos clave, permitiendo a las autoridades educativas identificar tendencias y patrones importantes. Esto ayudará a mejorar la gestión educativa y a responder de manera efectiva a los desafíos educativos actuales.
-
-Facilitación de la toma de decisiones estratégicas: Al proporcionar acceso a información clave de manera clara y concisa, DAT@-WAVE facilitará la toma de decisiones estratégicas en la gestión educativa. Esto ayudará a mejorar la eficacia y eficiencia de las políticas educativas.
-
-Acceso integral a la información: DAT@-WAVE ofrecerá un acceso integral a la información, permitiendo a las autoridades educativas acceder a datos relevantes en cualquier momento y desde cualquier lugar. Esto facilitará la gestión y el seguimiento de los programas educativos.
