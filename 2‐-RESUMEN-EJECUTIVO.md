@@ -29,7 +29,7 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 5- Debe poder cargar en cada año del punto 4, MI (matricula inicial), MM (maticula media), y MF (matrucula final), así como egresados y poder indicar la cantidad de estudiantes que aun disponendel periodo de 7 turnos consecutivos para poder egresar.
 6- Debe poder modificar la carga, informando el motivo de la modificación y fecha, por si rol roles proximos tuvieran reportes previos a ese cambio.
 
-## Del Rol Inspector - Autoridad Directiva: 
+## Del Rol Inspector - Director: 
 1- Generación de reporte "Total Institutos": Mostrara el numero total de Institutos incluyendo "Sedes", "Anexos" y "Extensiones áulicas" con un listado 
    de los contabilizados en el mismo.
 
@@ -41,7 +41,7 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
    en el mismo.
 
 5- Generación de reporte "Cantidad de ofertas por ciclo":  Mostrara el numero total de tecnicaturas ofertadas, con un listado de los contabilizados en 
-   el mismo.
+   el mismo e informara el tipo de apertura: a termino, Permanente.
 
 6- Generación de reporte "Matricula Total":  Mostrara el numero total de estudiantes, de todos los institutos 1°, 2° y 3° año, con un listado de la 
    cantidad total por Instituto.
@@ -63,7 +63,7 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 12- Generación de reporte "Rendimiento de cohorte": Mostrara el porcentajes de estudiantes que se concerban luego de compara la matricula de 
     estudiantes inicial de 1° año (abril), con la final de 3° año (diciembre). Al cargar este dato se podra incoorporar un campo que especifique la 
     cantidad de estudiantes que aun cuentan con la posibilidad de rendir en los proximos correspondientes siete turnos, que se permite, para que el 
-    estudiante finalmente egrese. Esto arrojara informacion relevante sobre si lo estudiantes concluyen en tiempo esperado sus estudios o no.
+    estudiante finalmente egrese. Esto arrojara informacion relevante sobre si lo estudiantes concluyen en tiempo esperado sus estudios o no. También informara si la cohorte es de apertura: a termino o Permanente.
  
 13- Cada reporte debe informar al usuario si los datos sufrieron alguna modificación y la causa de ello.
     Posibilidad de enviar los datos de un reporte, para que mediante intelicencia artificial sugiera politicas a implementar a fin de mejorar las tasas 
@@ -76,16 +76,11 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 16- Los reportes formato PDF, deben poder compartirse con colegas mediante la API de whatsApp.
 (habia pensado como medida de seguridad que verifique si el contacto al que se comparte esta resgitrado en sistema)
 
-`gola`
+17- Cada reporte generado debe poder arrojar valores que recepte un a intelicencia artificial y sugiera politicas para mejorar los  indicadores. 
 
+# Actores de App.
 
-
-
-
-
-
-
-
+![Rol Administrativo](https://github.com/AhumadaCeleste/DATA/assets/106411071/093d5811-a899-4838-82dd-6236467da442)
 
 
    
