@@ -74,6 +74,9 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 16- Los reportes formato PDF, deben poder compartirse con colegas mediante la API de whatsApp.
 (habia pensado como medida de seguridad que verifique si el contacto al que se comparte esta resgitrado en sistema)
 
+`gola`
+
+
 
 
 
