@@ -22,6 +22,7 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 2- En caso de ser un instituto anexo o extencion aulicas los mismos datos  debe poder vincularse a instituo sede del que depende.
 
 3- Se debe poder vincular los planes de estudios que son oferta propia de la institución con el instituto.
+
 4- Cada oferta institucional indicará si la misma corresponde al 1°, 2°, o 3° año.
 5- Debe poder cargar en cada año del punto 4, MI (matricula inicial), MM (maticula media), y MF (matrucula final), así como egresados y poder indicar la cantidad de estudiantes que aun disponendel periodo de 7 turnos consecutivos para poder egresar.
 6- Debe poder modificar la carga, informando el motivo de la modificación y fecha, por si rol roles proximos tuvieran reportes previos a ese cambio.
@@ -29,32 +30,47 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 ## Del Rol Inspector - Autoridad Directiva: 
 1- Generación de reporte "Total Institutos": Mostrara el numero total de Institutos incluyendo "Sedes", "Anexos" y "Extensiones áulicas" con un listado 
    de los contabilizados en el mismo.
+
 2- Generación de reporte "Total institutos Sedes": Mostrara el numero total de Institutos sedes, con un listado de los contabilizados en el mismo.
+
 3- Generación de reporte "Total institutos Anexos": Mostrara el numero total de Institutos anexos, con un listado de los contabilizados en el mismo.
+
 4- Generación de reporte "Total institutos Extensiones Áulicas": Mostrara el numero total de extenciones áulicas, con un listado de los contabilizados 
    en el mismo.
+
 5- Generación de reporte "Cantidad de ofertas por ciclo":  Mostrara el numero total de tecnicaturas ofertadas, con un listado de los contabilizados en 
    el mismo.
+
 6- Generación de reporte "Matricula Total":  Mostrara el numero total de estudiantes, de todos los institutos 1°, 2° y 3° año, con un listado de la 
    cantidad total por Instituto.
+
 7- Generación de reporte "Matricula Total por Instituto":  Mostrara el numero total de estudiantes, de todos los institutos 1°, 2° y 3° año, con un 
    listado de la ofertas y cantidad de estudiantes en cada una de ellas.
+
 8- Generación de reporte "Tasa de retención inicial": Mostrara el porcentajes de estudiantes que se concerban. Esto tomara como parametros matricula de 
    1° año inicial (matricula de abril) y la comparara con la matricula de 1° año matricula media (matricula de julio). Lo mismo con 2° y 3° año.
+
 9- Generación de reporte "Tasa de retención final": Mostrara el porcentajes de estudiantes que se concerban. Esto tomara como parametros matricula de 
    1° año media (matricula de julio) y la comparara con la matricula de 1° año matricula final (matricula de diciembre). Lo mismo con 2° y 3° año.
+
 10- Generación de reporte "Rendimiento de ciclo": Mostrara el porcentajes de estudiantes que se concerban. Esto tomara como parametros matricula de 1° 
     año inicial (matricula de abril) y la comparara con la matricula de 1° año matricula final (matricula de diciembre). Lo mismo con 2° y 3° año.
+
 11- Generación de reporte "Egresados": Mostrara la cantidad de egresados por cohorte de cada tecnicatura ofrecida en un Instituto. 
+
 12- Generación de reporte "Rendimiento de cohorte": Mostrara el porcentajes de estudiantes que se concerban luego de compara la matricula de 
     estudiantes inicial de 1° año (abril), con la final de 3° año (diciembre). Al cargar este dato se podra incoorporar un campo que especifique la 
     cantidad de estudiantes que aun cuentan con la posibilidad de rendir en los proximos correspondientes siete turnos, que se permite, para que el 
-    estudiante finalmente egrese. Esto arrojara informacion relevante sobre si lo estudiantes concluyen en tiempo esperado sus estudios o no. 
+    estudiante finalmente egrese. Esto arrojara informacion relevante sobre si lo estudiantes concluyen en tiempo esperado sus estudios o no.
+ 
 13- Cada reporte debe informar al usuario si los datos sufrieron alguna modificación y la causa de ello.
     Posibilidad de enviar los datos de un reporte, para que mediante intelicencia artificial sugiera politicas a implementar a fin de mejorar las tasas 
     de rendimiento de los ciclos o cohortes.
+
 14- Cada reporte debe contar con un membrete de la fecha y hora en el que el mismo fue emitido.  
+
 15- Cada reporte generado debe poder exportarse en formato PDF para segurar su imposibilidad de modificaciones.
+
 16- Los reportes formato PDF, deben poder compartirse con colegas mediante la API de whatsApp.
 (habia pensado como medida de seguridad que verifique si el contacto al que se comparte esta resgitrado en sistema)
 
