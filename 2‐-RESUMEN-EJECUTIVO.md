@@ -1,18 +1,15 @@
-DAT@-WAVE se concibe como una herramienta ágil e intuitiva para la generación de reportes, que proporciona a las autoridades educativas herramientas objetivas para abordar y comprender los desafíos actuales de la educación, facilitando así la toma de decisiones informadas. Su Proposito es brindar a las autoridades educativas de nivel ministerial una visión clara y detallada de los datos de retención estudiantil a través de el avance del ciclo lectivo, y cohortes, (en su primera parte), así como información global relevante sobre los institutos y su personal, (segunda parte).
+Con DAT@-WAVE, las autoridades educativas podrán generar informes detallados sobre la retención estudiantil a lo largo del ciclo lectivo, y las cohortes, acceder a información relevante sobre institutos y personal educativo (segunda parte), y explorar de manera eficiente datos clave para identificar tendencias y patrones importantes. Esto facilitará la toma de decisiones estratégicas en la gestión educativa, mejorando la eficacia y eficiencia de las políticas educativas.
 
-El software se desarrolla siguiendo las directrices del estándar IEEE 830, que establece los requisitos de software para garantizar su comprensión, medición y verificación a lo largo de todo el ciclo de vida del producto.
+DAT@-WAVE ofrece un acceso integral a la información, permitiendo a las autoridades educativas acceder a datos relevantes en cualquier momento y desde cualquier lugar. Con esta herramienta, las autoridades educativas podrán gestionar y hacer seguimiento de los programas educativos de manera más efectiva, mejorando así la calidad de la educación. Con ello podrán cdisponer de la oferta academica por ciudad, departamento, tasa de retención de alumnos,
 
-PARTICIPANTES
-Product Owner: Pablo Arona / Piombo Cecilia.
-Scrum Master: María Celeste Ahumada.
-Developers Teams: María Celeste Ahumada
-FORMA DE TRABAJO
-A partir de las issues, el participante se asignara la tarea a resolver.
+Funcionalidades de DAT@-WAVE
 
-Diariamente en Dayli se completa en discussions las tareas que el participante va a realizar: [Dayli] (https://github.com/AhumadaCeleste/DATA/discussions/1#discussion-6439696).
+Generación de informes detallados: DAT@-WAVE permitirá a las autoridades educativas generar informes detallados sobre la retención estudiantil a lo largo de las cohortes. Estos informes proporcionarán una visión clara y detallada de los datos, facilitando la toma de decisiones informadas.
 
-Utilizare ramas por tareas. Una vez creada la tarea y el participante se la asigna, se abre una rama de la misma. Una vez finalizada la tarea se hace el pull request a Dev para su revisión y aprobación.
+Acceso a información relevante: La aplicación proporcionará acceso a información relevante sobre institutos y personal educativo. Esto permitirá a las autoridades educativas tener una visión global de la situación educativa y tomar decisiones estratégicas basadas en datos concretos.
 
-Una vez por semana ejecutare reviciones para evaluar los avances (Weekly Sprint).
+Exploración eficiente de datos clave: DAT@-WAVE facilitará la exploración eficiente de datos clave, permitiendo a las autoridades educativas identificar tendencias y patrones importantes. Esto ayudará a mejorar la gestión educativa y a responder de manera efectiva a los desafíos educativos actuales.
 
-Al cierre de cada sprint, una vez finalizado con todo lo requerido, se hace el merge a la rama Main.
+Facilitación de la toma de decisiones estratégicas: Al proporcionar acceso a información clave de manera clara y concisa, DAT@-WAVE facilitará la toma de decisiones estratégicas en la gestión educativa. Esto ayudará a mejorar la eficacia y eficiencia de las políticas educativas.
+
+Acceso integral a la información: DAT@-WAVE ofrecerá un acceso integral a la información, permitiendo a las autoridades educativas acceder a datos relevantes en cualquier momento y desde cualquier lugar. Esto facilitará la gestión y el seguimiento de los programas educativos.
