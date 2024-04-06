@@ -18,7 +18,9 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 ## El rol Administrativo permitira cargar información como:
 
 1- Nombre del Instituto, codigo de Empresa (EE), CUE, departamento a la que pertenece y ciudad.
+
 2- En caso de ser un instituto anexo o extencion aulicas los mismos datos  debe poder vincularse a instituo sede del que depende.
+
 3- Se debe poder vincular los planes de estudios que son oferta propia de la institución con el instituto.
 4- Cada oferta institucional indicará si la misma corresponde al 1°, 2°, o 3° año.
 5- Debe poder cargar en cada año del punto 4, MI (matricula inicial), MM (maticula media), y MF (matrucula final), así como egresados y poder indicar la cantidad de estudiantes que aun disponendel periodo de 7 turnos consecutivos para poder egresar.
