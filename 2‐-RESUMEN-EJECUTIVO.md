@@ -85,6 +85,9 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 ![Rol Inspector, Director ](https://github.com/AhumadaCeleste/DATA/assets/106411071/562bd928-4c2d-4836-bfe0-fb0c45211b79)
 
 # Casos de uso.
-Rol Administrativo:
 
-![Administrativo](https://github.com/AhumadaCeleste/DATA/assets/106411071/ab51485c-a573-415b-b189-0b48da7353f0)
+## Rol Administrativo:
+
+![CU Agregar Instituto](https://github.com/AhumadaCeleste/DATA/assets/106411071/09f19109-e2ed-4cd7-9506-263802fc10aa)
+
+
