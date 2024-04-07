@@ -97,7 +97,8 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 
 ![Rol Administrador](https://github.com/AhumadaCeleste/DATA/assets/106411071/b291b0b3-8edd-4309-b886-1dd067713458)
 
-## Director: 
+## Director: ![Director Pequeño](https://github.com/AhumadaCeleste/DATA/assets/106411071/37a01f98-a935-452d-b87b-d73c1e82f7da)
+
 ![Rol Director](https://github.com/AhumadaCeleste/DATA/assets/106411071/2a43cb8c-8946-439a-ac65-e218022cb989)
 
 
