@@ -15,6 +15,16 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 
 # Funcionalidades de DAT@-WAVE
 
+
+
+## Del Rol Usuario:
+
+
+
+
+ 
+
+
 ## El rol Administrativo permitira cargar información como:
 
 1- Nombre del Instituto, codigo de Empresa (EE), CUE, departamento a la que pertenece y ciudad.
@@ -28,6 +38,7 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 5- Debe poder cargar en cada año del punto 4, MI (matricula inicial), MM (maticula media), y MF (matrucula final), así como egresados y poder indicar la cantidad de estudiantes que aun disponen del periodo de 7 turnos consecutivos para poder egresar.
 
 6- Debe poder modificar la carga, informando el motivo de la modificación y fecha, por si rol roles proximos tuvieran reportes previos a ese cambio.
+
 
 
 ## Del Rol Inspector - Director: 
