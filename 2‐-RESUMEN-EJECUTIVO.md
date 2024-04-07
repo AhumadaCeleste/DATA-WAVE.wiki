@@ -101,18 +101,21 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 # Casos de uso.
 
 ## Rol Usuario.
+### Carga Matricula - Egresados
 ![Caso de uso Usuario](https://github.com/AhumadaCeleste/DATA/assets/106411071/52089bdb-6fee-4e31-84b1-90a296c6b516)
+
+### Carga Matricula - Egresados
+![Caso uso Usuario consulta oferta](https://github.com/AhumadaCeleste/DATA/assets/106411071/51223fb6-787b-4e54-aae0-0133c746ffc2)
 
 ## Rol Administrador.
 ### Creacion de Instituto
 ![Caso de uso Adm  alta Inst](https://github.com/AhumadaCeleste/DATA/assets/106411071/21dd8a97-5347-4427-9e7c-fedfaf8ebec1)
 
-
-
 ### ABM Oferta
-
 ![Caso de uso ABM ofertas](https://github.com/AhumadaCeleste/DATA/assets/106411071/f4b0bb68-09e9-4fd3-9991-c0e2bad0b9b5)
 
+### ABM Cohorte
+![Caso de uso Adm  ABM Cohorte](https://github.com/AhumadaCeleste/DATA/assets/106411071/6ed7a426-2b5b-434a-a5b3-2fdfb32ec65d)
 
 ## Rol Director.
 
