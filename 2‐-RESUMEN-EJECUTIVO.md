@@ -80,10 +80,8 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
     fin de mejorar las tasas y rendimiento de los ciclos o cohortes. Este se enviara mediante formato CSV.
 
 ## Previstos en caso de alcanzar disponer de tiempo en el sprint final: 
-    -Cada reporte debe informar al usuario si los datos sufrieron alguna modificación y la causa de ello.
-    Posibilidad de enviar los datos de un reporte, para que mediante intelicencia artificial sugiera politicas 
-    a implementar a fin de mejorar las tasas 
-    de rendimiento de los ciclos o cohortes.
+    -Cada reporte debe informar al usuario si los datos sufrieron alguna modificación y la causa de ello. Reponte de eventos.
+  
 
 
 # Actores de App.
