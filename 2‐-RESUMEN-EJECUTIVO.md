@@ -88,17 +88,13 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 
 # Actores de App.
 
-## Usuarios: ![Usuario pequeño](https://github.com/AhumadaCeleste/DATA/assets/106411071/f7253dea-8029-4fd9-87d7-8367528f3a20)
-
-
+## Usuarios: ![Usuario pequeño](https://github.com/AhumadaCeleste/DATA/assets/106411071/d8876b06-e8eb-4052-b8ab-048691aace24)
 ![Rol usuario](https://github.com/AhumadaCeleste/DATA/assets/106411071/8a8137e2-e4a1-4f4e-a134-4bce60f63daa)
 
-## Adminstrador: ![Administrador Pequeño](https://github.com/AhumadaCeleste/DATA/assets/106411071/76e191f6-a5f9-4503-8e36-0e8030bb9c3e)
-
+## Adminstrador: ![Administrador Pequeño](https://github.com/AhumadaCeleste/DATA/assets/106411071/329a5a29-d300-4569-9e69-d737095fcc37)
 ![Rol Administrador](https://github.com/AhumadaCeleste/DATA/assets/106411071/b291b0b3-8edd-4309-b886-1dd067713458)
 
-## Director: ![Director Pequeño](https://github.com/AhumadaCeleste/DATA/assets/106411071/37a01f98-a935-452d-b87b-d73c1e82f7da)
-
+## Director: ![Director Pequeño](https://github.com/AhumadaCeleste/DATA/assets/106411071/befc2693-01b9-47bc-916a-ee7834bec6c4)
 ![Rol Director](https://github.com/AhumadaCeleste/DATA/assets/106411071/2a43cb8c-8946-439a-ac65-e218022cb989)
 
 
