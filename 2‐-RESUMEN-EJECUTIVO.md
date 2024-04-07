@@ -109,7 +109,8 @@ Creacion de Instituto
 
 
 ABM Oferta
-![Caso de uso ABM ofertas](https://github.com/AhumadaCeleste/DATA/assets/106411071/5541c136-68a6-454b-b7ba-6658618450ad)
+![Caso de uso ABM ofertas](https://github.com/AhumadaCeleste/DATA/assets/106411071/f4b0bb68-09e9-4fd3-9991-c0e2bad0b9b5)
+
 
 ## Rol Director.
 
