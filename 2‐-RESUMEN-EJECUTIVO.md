@@ -104,6 +104,7 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 ![Caso de uso Usuario](https://github.com/AhumadaCeleste/DATA/assets/106411071/52089bdb-6fee-4e31-84b1-90a296c6b516)
 
 ## Rol Administrador.
+Creacion de Instituto
 ![Caso de uso Adm  alta Inst](https://github.com/AhumadaCeleste/DATA/assets/106411071/ddcc9424-0fb5-426f-a1b1-7a85c0440777)
 
 ## Rol Director.
