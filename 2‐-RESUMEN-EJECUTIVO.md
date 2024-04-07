@@ -107,5 +107,8 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 Creacion de Instituto
 ![Caso de uso Adm  alta Inst](https://github.com/AhumadaCeleste/DATA/assets/106411071/21dd8a97-5347-4427-9e7c-fedfaf8ebec1)
 
+ABM Oferta
+![Caso de uso ABM ofertas](https://github.com/AhumadaCeleste/DATA/assets/106411071/5541c136-68a6-454b-b7ba-6658618450ad)
+
 ## Rol Director.
 
