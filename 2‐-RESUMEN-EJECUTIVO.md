@@ -88,10 +88,12 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 
 # Actores de App.
 
-## Usuarios: 
+## Usuarios: ![Usuario](https://github.com/AhumadaCeleste/DATA/assets/106411071/3ac71d48-6170-4f73-8cc0-32f7e095dfb1)
+
 ![Rol usuario](https://github.com/AhumadaCeleste/DATA/assets/106411071/8a8137e2-e4a1-4f4e-a134-4bce60f63daa)
 
-## Adminstrador: 
+## Adminstrador: ![Administrador](https://github.com/AhumadaCeleste/DATA/assets/106411071/02fe1225-e00e-458a-b318-4f7b5890d602)
+
 ![Rol Administrador](https://github.com/AhumadaCeleste/DATA/assets/106411071/b291b0b3-8edd-4309-b886-1dd067713458)
 
 ## Director: 
