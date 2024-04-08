@@ -2,7 +2,7 @@
 ***
 Con DAT@-WAVE, las autoridades educativas podrán generar diversos informes de interés que contribuyan a la toma de decisiones para promover el éxito y rendimiento de las cohortes. Esta herramienta proporcionará una carga eficiente de información para los roles administrativos, lo que facilitará la implementación de políticas educativas que enriquezcan la educación y promuevan el mejor aprovechamiento de los recursos disponibles. DAT@-WAVE se convertirá en una herramienta fundamental en la toma de decisiones para mejorar la educación y el rendimiento estudiantil.
 
-Podrán generar reportes que indiquen la cantidad de institutos, discriminando entre sedes, anexos y extensiones áulicas, así como la cantidad de ofertas por ciclo lectivo, matrícula total integrando todos los institutos y ofertas, matrícula total por instituto y discriminando el total de estudiantes por cada una de las ofertas. También podrán obtener reportes que muestren la tasa de retención de estudiantes comparando cada año con la matrícula cargada en el inicio del ciclo del mes de abril (Matricula Inicial), con la media del mes de julio (Matricula Media) y la del mes de diciembre (Matricula Final), así como el rendimiento de la misma comparando la matrícula inicial (abril) contra la final (diciembre). Además, tendrán la posibilidad de tomar la matrícula media de 1° año y compararla con el total de egresados de la misma cohorte para calcular el porcentaje de rendimiento de la misma.
+Podrán generar reportes que indiquen la cantidad de institutos, discriminando entre sedes, anexos y extensiones áulicas, así como la cantidad de ofertas por ciclo lectivo, matrícula total integrando todos los institutos y ofertas por instituto, matrícula total por instituto y diferenciar el total de estudiantes por cada una de las ofertas. También podrán obtener reportes que muestren la tasa de retención de estudiantes comparando cada año con la matrícula cargada en el inicio del ciclo del mes de abril (Matricula Inicial), con la media del mes de julio (Matricula Media) y la del mes de diciembre (Matricula Final), así como el rendimiento de la misma comparando la matrícula inicial (abril) contra la final (diciembre). Además, tendrán la posibilidad de tomar la matrícula media de 1° año y compararla con el total de egresados de la misma cohorte para calcular el porcentaje de rendimiento de la misma.
 
 Con la integración de la API de WhatsApp, los usuarios de DAT@-WAVE pueden compartir los reportes generados de forma rápida y sencilla. Estos reportes están en formato PDF, lo que garantiza que la información contenida en ellos no pueda ser modificada, asegurando su integridad y fiabilidad.
 
@@ -15,26 +15,29 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 
 # Funcionalidades de DAT@-WAVE
 
+*Generación de informes de interés: Permite generar informes que contribuyan a la toma de decisiones para promover el éxito y rendimiento de las cohortes educativas.
+
+*Carga eficiente de información: Proporciona una carga eficiente de información para roles administrativos, facilitando la implementación de políticas educativas.
+
+*Generación de diversos tipos de informes: Puede generar reportes que incluyan información sobre la cantidad de institutos, sedes, anexos y extensiones áulicas, así como la cantidad de ofertas por ciclo lectivo, matrícula total, matrícula por instituto, cantidad de estudiantes por oferta, entre otros.
+
+*Reportes sobre la tasa de retención de estudiantes: Permite obtener reportes que muestren la tasa de retención de estudiantes comparando diferentes momentos del ciclo lectivo (inicio, media y final), así como el rendimiento de la misma.
+
+*Comparación de matrícula media y egresados: Permite tomar la matrícula media de 1° año y compararla con el total de egresados de la misma cohorte para *calcular el porcentaje de rendimiento de la misma.
+
+*Integración de la API de WhatsApp: Permite compartir los reportes generados de forma rápida y sencilla a través de WhatsApp en formato PDF, asegurando la integridad y fiabilidad de la información.
+
+*Integración de inteligencia artificial: Permite analizar los datos de retención estudiantil y ofrecer sugerencias de políticas específicas para mejorar la tasa de retención de estudiantes.
+
+*Mejora en la gestión educativa: Estas funcionalidades fortalecen la capacidad de DAT@-WAVE para ofrecer una gestión educativa eficiente y efectiva, mejorando la calidad de la educación y el éxito de los estudiantes.
 
 
+# Especificacion de funcionalidades por rol:
 ## Rol Usuario: 
 ![Rol Usuario](https://github.com/AhumadaCeleste/DATA/assets/106411071/4bae7e6d-6805-414c-a693-02a4b950b9bc)
 
-
 ## Rol Administrativo
-
-1- Crear Instituto, Sedes, anexos y extenciones aulicas, editar, eliminar y consultar.
-
-2- Crear ofertas educativas.
-
-3- Vincular la oferta educativa al los Institutos.
-
-4- Crear cohortes.
-
-5- Debe poder cargar en cada año del punto 4, MI (matricula inicial), MM (maticula media), y MF (matrucula final), así como egresados y poder indicar la cantidad de estudiantes que aun disponen del periodo de 7 turnos consecutivos para poder egresar.
-
-6- Debe poder modificar la carga, informando el motivo de la modificación y fecha, por si rol roles proximos tuvieran reportes previos a ese cambio.
-
+![Rol Administrador](https://github.com/AhumadaCeleste/DATA/assets/106411071/caa6bd91-b034-4669-b5ad-16d1e07ee208)
 
 
 ## Del Rol Inspector - Director: 
@@ -89,7 +92,6 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 ## Previstos en caso de alcanzar disponer de tiempo en el sprint final: 
     -Cada reporte debe informar al usuario si los datos sufrieron alguna modificación y la causa de ello. Reponte de eventos.
   
-
 
 # Actores de App.
 
