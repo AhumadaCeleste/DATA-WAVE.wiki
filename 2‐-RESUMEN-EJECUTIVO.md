@@ -128,7 +128,8 @@ Cada reporte debe contar con un membrete de la fecha y hora en el que fue emitid
 
 Cada reporte generado debe poder exportarse en formato PDF para asegurar su imposibilidad de modificaciones.
 
-Los reportes formato PDF deben poder compartirse con colegas mediante la API de WhatsApp. Se verifica si el contacto al que se comparte está registrado en el sistema, y se incluye información del usuario, fecha y hora en el que fue generado.
+Los reportes formato PDF deben poder compartirse con colegas mediante la API de WhatsApp. Se verifica si el contacto al que se
+comparte está registrado en el sistema, y se incluye información del usuario, fecha y hora en el que fue generado.
 
 ABM institutos, anexos y extensiones áulicas, y vinculación entre ellos.
 
