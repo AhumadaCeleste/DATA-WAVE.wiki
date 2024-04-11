@@ -1,9 +1,11 @@
-
 A raíz de una necesidad frecuente en mi actividad laboral es que pienso el presente proyecto como una herramienta que al completar pueda implementar para facilitar la generación de reporte los cuales usualmente se solicitan con poco tiempo de anticipación y que a la actualidad se generan de modo anticuado, con el uso de planillas excel que implican la construcción de planillas y en ocasión se generan errores.
 Es cotidiana la solictud de datos por parte de autoridades a nivel ministerial que contribuyan a la toma de desiciones.
+Pese a mi conocimiento en lo que refiere a la nececidad elaboro una entrevista con multiples actores a fines de captar diferentes nociones respecto a las nececidades.
 
-Tipo de elicitación:_ Análisis de Documentación Existente_
-                     Se efectua una revisión profunda de los informes elevados a fin de observar la información que suele ser requerida.
+vinculo entrevista: 
+
+
+Se efectua una revisión profunda de los informes elevados a fin de observar la información que suele ser requerida.
 De esta desprende:
 * Cantidad de Institutos.
 * Informar cantidad de SEDES, ANEXOS, EXTENCIONES ÁULICAS.
