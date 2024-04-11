@@ -1,3 +1,5 @@
+ACA REVISAR
+
 Funcionalidades Prioritarias:
 Generación de Reportes: Permitir la generación de diversos informes de interés para las autoridades educativas, como cantidad de institutos, ofertas por ciclo lectivo, matrícula total, tasa de retención de estudiantes, rendimiento de ciclo, egresados, entre otros.
 
