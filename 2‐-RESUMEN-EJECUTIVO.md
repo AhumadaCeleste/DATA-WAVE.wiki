@@ -148,6 +148,8 @@ Cada reporte generado cuenta con la posibilidad de enviarse para que, mediante i
 ## Rol Administrativo
 ![Rol Administrador](https://github.com/AhumadaCeleste/DATA/assets/106411071/caa6bd91-b034-4669-b5ad-16d1e07ee208)
 
+## Rol Director
+![Rol Director](https://github.com/AhumadaCeleste/DATA/assets/106411071/44b3bb8e-759f-44af-974d-6cc6a38c53eb)
 
 # Casos de uso.
 
