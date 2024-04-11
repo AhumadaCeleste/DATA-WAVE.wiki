@@ -134,12 +134,6 @@ DEL ROL DIRECTOR:
 *Los reportes formato PDF deben poder compartirse con colegas mediante la API de WhatsApp. Se verifica si el contacto al que se
 comparte está registrado en el sistema, y se incluye información del usuario, fecha y hora en el que fue generado.
 
-*ABM institutos, anexos y extensiones áulicas, y vinculación entre ellos.
-
-*ABM cohortes, y vinculación a los institutos.
-
-*ABM ofertas y vinculación a los institutos.
-
 *Cada reporte generado cuenta con la posibilidad de enviarse para que, mediante inteligencia artificial, se sugieran políticas a implementar para mejorar las tasas y rendimiento de los ciclos o cohortes. Este se envía en formato CSV.
 
 #Especificacion de funcionalidades por rol:
