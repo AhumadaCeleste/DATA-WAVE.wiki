@@ -96,7 +96,7 @@ Consultar las ofertas: Los usuarios pueden acceder a información detallada sobr
 17- Cada reporte generado contara con la posibilidad de enviarse, para que mediante intelicencia artificial sugiera politicas a implementar a 
     fin de mejorar las tasas y rendimiento de los ciclos o cohortes. Este se enviara mediante formato CSV.
 
-## Previstos en caso de alcanzar disponer de tiempo en el sprint final: 
+Previstos en caso de alcanzar disponer de tiempo en el sprint final: 
     -Cada reporte debe informar al usuario si los datos sufrieron alguna modificación y la causa de ello. 
      Reporte de eventos.
 
