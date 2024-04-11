@@ -17,6 +17,7 @@ Desarrollarse siguiendo las directrices del estándar IEEE 830 para garantizar s
  * A partir de las issues, el participante se asignara la tarea a resolver. 
 
  * Diariamente en Dayli se completa en discussions las tareas que el participante va a realizar: [Dayli] 
+https://github.com/AhumadaCeleste/DATA/discussions
 
 
  * Utilizare ramas por tareas. Una vez creada la tarea y el participante se la asigna, se abre una rama de la misma.
