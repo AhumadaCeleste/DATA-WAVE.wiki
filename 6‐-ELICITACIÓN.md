@@ -2,7 +2,7 @@ A raíz de una necesidad frecuente en mi actividad laboral es que pienso el pres
 Es cotidiana la solictud de datos por parte de autoridades a nivel ministerial que contribuyan a la toma de desiciones.
 Pese a mi conocimiento en lo que refiere a la nececidad elaboro una entrevista con multiples actores a fines de captar diferentes nociones respecto a las nececidades.
 
-vinculo entrevista: 
+## Entrevista: 
 
 
 Se efectua una revisión profunda de los informes elevados a fin de observar la información que suele ser requerida.
