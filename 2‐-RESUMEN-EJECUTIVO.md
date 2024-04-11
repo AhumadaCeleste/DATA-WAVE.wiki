@@ -143,7 +143,7 @@ comparte está registrado en el sistema, y se incluye información del usuario, 
 *Cada reporte generado cuenta con la posibilidad de enviarse para que, mediante inteligencia artificial, se sugieran políticas a implementar para mejorar las tasas y rendimiento de los ciclos o cohortes. Este se envía en formato CSV.
 
 
-##Especificacion de funcionalidades por rol:
+#Especificacion de funcionalidades por rol:
 
 Rol Usuario: 
 ![Rol Usuario](https://github.com/AhumadaCeleste/DATA/assets/106411071/4bae7e6d-6805-414c-a693-02a4b950b9bc)
