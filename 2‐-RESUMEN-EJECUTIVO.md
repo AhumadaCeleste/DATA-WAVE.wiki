@@ -160,13 +160,26 @@ Carga Matricula - Egresados
  Rol Administrador.
 
  Creacion de Instituto
+
 ![Caso de uso Adm  alta Inst](https://github.com/AhumadaCeleste/DATA/assets/106411071/21dd8a97-5347-4427-9e7c-fedfaf8ebec1)
 
  ABM Oferta
+
 ![Caso de uso ABM ofertas](https://github.com/AhumadaCeleste/DATA/assets/106411071/f4b0bb68-09e9-4fd3-9991-c0e2bad0b9b5)
 
 ABM Cohorte
+
 ![Caso de uso Adm  ABM Cohorte](https://github.com/AhumadaCeleste/DATA/assets/106411071/6ed7a426-2b5b-434a-a5b3-2fdfb32ec65d)
 
+Rol Director.
+Cantidad de Institutos
+![Caso de Uso Director Cantidad de Institutos ](https://github.com/AhumadaCeleste/DATA/assets/106411071/e030fad2-8fa3-45fd-856e-e7db898d55cb)
 
 
+Matricula
+
+![Director Caso de uso Matricula](https://github.com/AhumadaCeleste/DATA/assets/106411071/c8f40894-da55-4e7b-8885-1c7205b9fc79)
+
+Oferta de ciclo
+
+![Director Caso de uso oferta de ciclo ](https://github.com/AhumadaCeleste/DATA/assets/106411071/97f3f5d4-20bb-40bf-b3fb-12b156e64cf1)
