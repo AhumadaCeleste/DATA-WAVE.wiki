@@ -23,7 +23,7 @@ De esta desprende:
 
 Dado a que estaran cargados los Intitutos, con localidad, departamento, oferta academica sería de mucha utilidad contar con la informacion propia del establecimiento, como Codigo de Empresa (EE), cue, domicilio, telefono. y a futuro con añadir la planta funcional.
 
-# Documentación de referencia
+## Documentación de referencia
 En el siguiente enlace se presenta la documentación como evidencia de las tablas que elaboran para la obtención de los datos que son requeridos de manera inmediata y sin antelación. https://drive.google.com/drive/folders/1sfk_EShN1C5Vue5cSQdW7exTY_m4E2jM?usp=sharing
 
 
