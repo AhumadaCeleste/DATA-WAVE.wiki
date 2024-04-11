@@ -19,7 +19,7 @@ Desarrollarse siguiendo las directrices del estándar IEEE 830 para garantizar s
  * Diariamente en Dayli se completa en discussions las tareas que el participante va a realizar: [Dayli] 
  
 
-cORREGIR VINCULO (https://github.com/AhumadaCeleste/DATA/discussions/1#discussion-6439696).
+cORREGIR VINCULO https://github.com/AhumadaCeleste/DATA/discussions/1#discussion-6439696.
 
  * Utilizare ramas por tareas. Una vez creada la tarea y el participante se la asigna, se abre una rama de la misma.
  Una vez finalizada la tarea se hace el pull request a Dev para su revisión y aprobación.
