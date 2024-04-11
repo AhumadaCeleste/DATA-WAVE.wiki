@@ -1,4 +1,4 @@
-# Técnica 
+## Técnica 
 En esta investigación, se analizarán los componentes clave de la arquitectura técnica de DAT@-WAVE, incluyendo el backend, la base de datos y el frontend, para determinar su viabilidad técnica.
 
 Arquitectura Técnica
@@ -18,7 +18,7 @@ La arquitectura técnica de DAT@-WAVE ha sido diseñada cuidadosamente para gara
 La investigación de viabilidad técnica ha demostrado que DAT@-WAVE es técnicamente viable y tiene el potencial de proporcionar a las autoridades educativas una herramienta poderosa para mejorar la educación y el rendimiento estudiantil. La arquitectura técnica sólida y las tecnologías modernas utilizadas en DAT@-WAVE garantizan su capacidad para manejar las demandas de un entorno educativo dinámico y en constante evolución.
 
 
-# Comercial
+##  Comercial
 Mercado Objetivo
 El mercado objetivo de DAT@-WAVE son las autoridades educativas a nivel ministerial, responsables de la planificación y gestión de políticas educativas a nivel nacional o regional. Este mercado se compone de instituciones educativas, ministerios de educación y organismos gubernamentales relacionados con la educación.
 
