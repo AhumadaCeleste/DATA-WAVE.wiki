@@ -97,7 +97,8 @@ Consultar las ofertas: Los usuarios pueden acceder a información detallada sobr
     fin de mejorar las tasas y rendimiento de los ciclos o cohortes. Este se enviara mediante formato CSV.
 
 ## Previstos en caso de alcanzar disponer de tiempo en el sprint final: 
-    -Cada reporte debe informar al usuario si los datos sufrieron alguna modificación y la causa de ello. Reponte de eventos.
+    -Cada reporte debe informar al usuario si los datos sufrieron alguna modificación y la causa de ello. 
+     Reporte de eventos.
 
 ## Rol Director   
 Generación de reporte "Total Institutos": Muestra el número total de institutos, incluyendo sedes, anexos y extensiones áulicas, con un listado detallado de los contabilizados en el sistema.
