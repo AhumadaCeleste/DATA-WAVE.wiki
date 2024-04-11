@@ -142,7 +142,6 @@ comparte está registrado en el sistema, y se incluye información del usuario, 
 
 *Cada reporte generado cuenta con la posibilidad de enviarse para que, mediante inteligencia artificial, se sugieran políticas a implementar para mejorar las tasas y rendimiento de los ciclos o cohortes. Este se envía en formato CSV.
 
-
 #Especificacion de funcionalidades por rol:
 
 Rol Usuario: 
