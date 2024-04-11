@@ -31,6 +31,7 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 
 *Mejora en la gestión educativa: Estas funcionalidades fortalecen la capacidad de DAT@-WAVE para ofrecer una gestión educativa eficiente y efectiva, mejorando la calidad de la educación y el éxito de los estudiantes.
 
+ # Roles
 DEL ROL USUARIO: 
 El rol de usuario en DAT@-WAVE tiene acceso a diversas funcionalidades que le permiten gestionar la información relacionada con la matrícula, los egresados y las cohortes educativas de manera eficiente. Entre las principales funciones disponibles para este rol se encuentran:
 
