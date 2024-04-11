@@ -31,143 +31,146 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 
 *Mejora en la gestión educativa: Estas funcionalidades fortalecen la capacidad de DAT@-WAVE para ofrecer una gestión educativa eficiente y efectiva, mejorando la calidad de la educación y el éxito de los estudiantes.
 
-## Del Rol Usuario: 
+DEL ROL USUARIO: 
 El rol de usuario en DAT@-WAVE tiene acceso a diversas funcionalidades que le permiten gestionar la información relacionada con la matrícula, los egresados y las cohortes educativas de manera eficiente. Entre las principales funciones disponibles para este rol se encuentran:
 
-Alta, baja y modificación de matrícula inicial, media y final: Los usuarios pueden ingresar, eliminar o actualizar la información de la matrícula de los estudiantes en diferentes momentos del ciclo lectivo, incluyendo la matrícula inicial (abril), media (julio) y final (diciembre). Esto permite mantener actualizados los registros de los estudiantes en la plataforma.
+*Alta, baja y modificación de matrícula inicial, media y final: Los usuarios pueden ingresar, eliminar o actualizar la información de la matrícula de los estudiantes en diferentes momentos del ciclo lectivo, incluyendo la matrícula inicial (abril), media (julio) y final (diciembre). Esto permite mantener actualizados los registros de los estudiantes en la plataforma.
 
-ABM de egresados: Los usuarios pueden dar de alta, baja o modificar la información de los estudiantes que han egresado de la institución educativa. Esta función es importante para mantener un registro preciso de los egresados y su desempeño académico.
+*ABM de egresados: Los usuarios pueden dar de alta, baja o modificar la información de los estudiantes que han egresado de la institución educativa. Esta función es importante para mantener un registro preciso de los egresados y su desempeño académico.
 
-Informar cuántos estudiantes cuentan con 7 turnos consecutivos para rendir y egresar: DAT@-WAVE permite a los usuarios identificar y registrar a aquellos estudiantes que cumplen con los requisitos para rendir y egresar con 7 turnos consecutivos. Esta información es crucial para gestionar de manera efectiva el proceso de egreso de los estudiantes.
+*Informar cuántos estudiantes cuentan con 7 turnos consecutivos para rendir y egresar: DAT@-WAVE permite a los usuarios identificar y registrar a aquellos estudiantes que cumplen con los requisitos para rendir y egresar con 7 turnos consecutivos. Esta información es crucial para gestionar de manera efectiva el proceso de egreso de los estudiantes.
 
-Consultar cohortes: Los usuarios pueden consultar la información de las cohortes educativas, incluyendo datos como la cantidad de estudiantes, el rendimiento académico y otras estadísticas relevantes. Esto proporciona una visión general de la composición y el desempeño de las cohortes en un determinado período de tiempo.
+*Consultar cohortes: Los usuarios pueden consultar la información de las cohortes educativas, incluyendo datos como la cantidad de estudiantes, el rendimiento académico y otras estadísticas relevantes. Esto proporciona una visión general de la composición y el desempeño de las cohortes en un determinado período de tiempo.
 
-Consultar las ofertas: Los usuarios pueden acceder a información detallada sobre las ofertas educativas disponibles, incluyendo la cantidad de ofertas por ciclo lectivo, la matrícula total por instituto y otras estadísticas relacionadas. Esto facilita la planificación y el seguimiento de las ofertas educativas en la institución.
+*Consultar las ofertas: Los usuarios pueden acceder a información detallada sobre las ofertas educativas disponibles, incluyendo la cantidad de ofertas por ciclo lectivo, la matrícula total por instituto y otras estadísticas relacionadas. Esto facilita la planificación y el seguimiento de las ofertas educativas en la institución.
 
-## Del Rol Administrador: 
-
-1- Generación de reporte "Total Institutos": Mostrara el numero total de Institutos incluyendo "Sedes", "Anexos" y "Extensiones áulicas" con un listado 
+DEL ROL ADMINISTRADOR: 
+* Generación de reporte "Total Institutos": Mostrara el numero total de Institutos incluyendo "Sedes", "Anexos" y "Extensiones áulicas" con un listado 
    de los contabilizados en el mismo.
 
-2- Generación de reporte "Total institutos Sedes": Mostrara el numero total de Institutos sedes, con un listado de los contabilizados en el mismo.
+* Generación de reporte "Total institutos Sedes": Mostrara el numero total de Institutos sedes, con un listado de los contabilizados en el mismo.
 
-3- Generación de reporte "Total institutos Anexos": Mostrara el numero total de Institutos anexos, con un listado de los contabilizados en el mismo.
+* Generación de reporte "Total institutos Anexos": Mostrara el numero total de Institutos anexos, con un listado de los contabilizados en el mismo.
 
-4- Generación de reporte "Total institutos Extensiones Áulicas": Mostrara el numero total de extenciones áulicas, con un listado de los contabilizados 
+* Generación de reporte "Total institutos Extensiones Áulicas": Mostrara el numero total de extenciones áulicas, con un listado de los contabilizados 
    en el mismo.
 
-5- Generación de reporte "Cantidad de ofertas por ciclo":  Mostrara el numero total de tecnicaturas ofertadas, con un listado de los contabilizados en 
+* Generación de reporte "Cantidad de ofertas por ciclo":  Mostrara el numero total de tecnicaturas ofertadas, con un listado de los contabilizados en 
    el mismo e informara el tipo de apertura: a termino, Permanente.
 
-6- Generación de reporte "Matricula Total":  Mostrara el numero total de estudiantes, de todos los institutos 1°, 2° y 3° año, con un listado de la 
+* Generación de reporte "Matricula Total":  Mostrara el numero total de estudiantes, de todos los institutos 1°, 2° y 3° año, con un listado de la 
    cantidad total por Instituto.
 
-7- Generación de reporte "Matricula Total por Instituto":  Mostrara el numero total de estudiantes, de todos los institutos 1°, 2° y 3° año, con un 
+* Generación de reporte "Matricula Total por Instituto":  Mostrara el numero total de estudiantes, de todos los institutos 1°, 2° y 3° año, con un 
    listado de la ofertas y cantidad de estudiantes en cada una de ellas.
 
-8- Generación de reporte "Tasa de retención inicial": Mostrara el porcentajes de estudiantes que se concerban. Esto tomara como parametros matricula de 
+* Generación de reporte "Tasa de retención inicial": Mostrara el porcentajes de estudiantes que se concerban. Esto tomara como parametros matricula de 
    1° año inicial (matricula de abril) y la comparara con la matricula de 1° año matricula media (matricula de julio). Lo mismo con 2° y 3° año.
 
-9- Generación de reporte "Tasa de retención final": Mostrara el porcentajes de estudiantes que se concerban. Esto tomara como parametros matricula de 
+* Generación de reporte "Tasa de retención final": Mostrara el porcentajes de estudiantes que se concerban. Esto tomara como parametros matricula de 
    1° año media (matricula de julio) y la comparara con la matricula de 1° año matricula final (matricula de diciembre). Lo mismo con 2° y 3° año.
 
-10- Generación de reporte "Rendimiento de ciclo": Mostrara el porcentajes de estudiantes que se concerban. Esto tomara como parametros matricula de 1° 
+*Generación de reporte "Rendimiento de ciclo": Mostrara el porcentajes de estudiantes que se concerban. Esto tomara como parametros matricula de 1° 
     año inicial (matricula de abril) y la comparara con la matricula de 1° año matricula final (matricula de diciembre). Lo mismo con 2° y 3° año.
 
-11- Generación de reporte "Egresados": Mostrara la cantidad de egresados por cohorte de cada tecnicatura ofrecida en un Instituto. 
+*Generación de reporte "Egresados": Mostrara la cantidad de egresados por cohorte de cada tecnicatura ofrecida en un Instituto. 
 
-12- Generación de reporte "Rendimiento de cohorte": Mostrara el porcentajes de estudiantes que se concerban luego de compara la matricula de 
+*Generación de reporte "Rendimiento de cohorte": Mostrara el porcentajes de estudiantes que se concerban luego de compara la matricula de 
     estudiantes inicial de 1° año (abril), con la final de 3° año (diciembre). Al cargar este dato se podra incoorporar un campo que especifique la 
     cantidad de estudiantes que aun cuentan con la posibilidad de rendir en los proximos correspondientes siete turnos, que se permite, para que el 
     estudiante finalmente egrese. Esto arrojara informacion relevante sobre si lo estudiantes concluyen en tiempo esperado sus estudios o no. También 
     informara si la cohorte es de apertura: a termino o Permanente.
- 
-14- Cada reporte debe contar con un membrete de la fecha y hora en el que el mismo fue emitido.  
 
-15- Cada reporte generado debe poder exportarse en formato PDF para segurar su imposibilidad de modificaciones.
+*Cada reporte debe contar con un membrete de la fecha y hora en el que el mismo fue emitido.  
 
-16- Los reportes formato PDF, deben poder compartirse con colegas mediante la API de whatsApp.
-    (habia pensado como medida de seguridad que verifique si el contacto al que se comparte esta registrado en sistema), contando coi nformacion del 
+*Cada reporte generado debe poder exportarse en formato PDF para segurar su imposibilidad de modificaciones.
+
+*Los reportes formato PDF, deben poder compartirse con colegas mediante la API de whatsApp.
+     (habia pensado como medida de seguridad que verifique si el contacto al que se comparte esta registrado en sistema), contando coi nformacion del 
      usuario, fecha y hora en el que fue generado.
-17- ABM institutos, anexos y extenciones aulicas, poder vincularlos entre si.
-18- ABM cohortes, y vinnculacion a los institutos.
-19- abm ofertas y vincularlas a los intitutos
 
-17- Cada reporte generado contara con la posibilidad de enviarse, para que mediante intelicencia artificial sugiera politicas a implementar a 
+*ABM institutos, anexos y extenciones aulicas, poder vincularlos entre si.
+
+*ABM cohortes, y vinnculacion a los institutos.
+
+*abm ofertas y vincularlas a los intitutos
+*Cada reporte generado contara con la posibilidad de enviarse, para que mediante intelicencia artificial sugiera politicas a implementar a 
     fin de mejorar las tasas y rendimiento de los ciclos o cohortes. Este se enviara mediante formato CSV.
 
 Previstos en caso de alcanzar disponer de tiempo en el sprint final: 
     -Cada reporte debe informar al usuario si los datos sufrieron alguna modificación y la causa de ello. 
      Reporte de eventos.
 
-## Rol Director   
-Generación de reporte "Total Institutos": Muestra el número total de institutos, incluyendo sedes, anexos y extensiones áulicas, con un listado detallado de los contabilizados en el sistema.
+DEL ROL DIRECTOR:  
+*Generación de reporte "Total Institutos": Muestra el número total de institutos, incluyendo sedes, anexos y extensiones áulicas, con un listado detallado de los contabilizados en el sistema.
 
-Generación de reporte "Total institutos Sedes": Muestra el número total de institutos sedes, con un listado detallado de los contabilizados en el sistema.
+*Generación de reporte "Total institutos Sedes": Muestra el número total de institutos sedes, con un listado detallado de los contabilizados en el sistema.
 
-Generación de reporte "Total institutos Anexos": Muestra el número total de institutos anexos, con un listado detallado de los contabilizados en el sistema.
+*Generación de reporte "Total institutos Anexos": Muestra el número total de institutos anexos, con un listado detallado de los contabilizados en el sistema.
 
-Generación de reporte "Total institutos Extensiones Áulicas": Muestra el número total de extensiones áulicas, con un listado detallado de los contabilizados en el sistema.
+*Generación de reporte "Total institutos Extensiones Áulicas": Muestra el número total de extensiones áulicas, con un listado detallado de los contabilizados en el sistema.
 
-Generación de reporte "Cantidad de ofertas por ciclo": Muestra el número total de tecnicaturas ofertadas, con un listado detallado de los contabilizados en el sistema e informa el tipo de apertura: a término, permanente, etc.
+*Generación de reporte "Cantidad de ofertas por ciclo": Muestra el número total de tecnicaturas ofertadas, con un listado detallado de los contabilizados en el sistema e informa el tipo de apertura: a término, permanente, etc.
 
-Generación de reporte "Matrícula Total": Muestra el número total de estudiantes de todos los institutos en 1°, 2° y 3° año, con un listado detallado de la cantidad total por instituto.
+*Generación de reporte "Matrícula Total": Muestra el número total de estudiantes de todos los institutos en 1°, 2° y 3° año, con un listado detallado de la cantidad total por instituto.
 
-Generación de reporte "Matrícula Total por Instituto": Muestra el número total de estudiantes de todos los institutos en 1°, 2° y 3° año, con un listado detallado de las ofertas y cantidad de estudiantes en cada una de ellas.
+*Generación de reporte "Matrícula Total por Instituto": Muestra el número total de estudiantes de todos los institutos en 1°, 2° y 3° año, con un listado detallado de las ofertas y cantidad de estudiantes en cada una de ellas.
 
-Generación de reporte "Tasa de retención inicial": Muestra el porcentaje de estudiantes que se conservan, comparando la matrícula de 1° año inicial (abril) con la matrícula de 1° año media (julio). Lo mismo para 2° y 3° año.
+*Generación de reporte "Tasa de retención inicial": Muestra el porcentaje de estudiantes que se conservan, comparando la matrícula de 1° año inicial (abril) con la matrícula de 1° año media (julio). Lo mismo para 2° y 3° año.
 
-Generación de reporte "Tasa de retención final": Muestra el porcentaje de estudiantes que se conservan, comparando la matrícula de 1° año media (julio) con la matrícula de 1° año final (diciembre). Lo mismo para 2° y 3° año.
+*Generación de reporte "Tasa de retención final": Muestra el porcentaje de estudiantes que se conservan, comparando la matrícula de 1° año media (julio) con la matrícula de 1° año final (diciembre). Lo mismo para 2° y 3° año.
 
-Generación de reporte "Rendimiento de ciclo": Muestra el porcentaje de estudiantes que se conservan, comparando la matrícula de 1° año inicial (abril) con la matrícula de 1° año final (diciembre). Lo mismo para 2° y 3° año.
+*Generación de reporte "Rendimiento de ciclo": Muestra el porcentaje de estudiantes que se conservan, comparando la matrícula de 1° año inicial (abril) con la matrícula de 1° año final (diciembre). Lo mismo para 2° y 3° año.
 
-Generación de reporte "Egresados": Muestra la cantidad de egresados por cohorte de cada tecnicatura ofrecida en un instituto.
+*Generación de reporte "Egresados": Muestra la cantidad de egresados por cohorte de cada tecnicatura ofrecida en un instituto.
 
-Generación de reporte "Rendimiento de cohorte": Muestra el porcentaje de estudiantes que se conservan luego de comparar la matrícula inicial de 1° año (abril) con la final de 3° año (diciembre). Informa la cantidad de estudiantes que aún cuentan con la posibilidad de rendir en los próximos siete turnos para finalmente egresar. También informa si la cohorte es de apertura: a término o permanente.
+*Generación de reporte "Rendimiento de cohorte": Muestra el porcentaje de estudiantes que se conservan luego de comparar la matrícula inicial de 1° año (abril) con la final de 3° año (diciembre). Informa la cantidad de estudiantes que aún cuentan con la posibilidad de rendir en los próximos siete turnos para finalmente egresar. También informa si la cohorte es de apertura: a término o permanente.
 
-Cada reporte debe contar con un membrete de la fecha y hora en el que fue emitido.
+*Cada reporte debe contar con un membrete de la fecha y hora en el que fue emitido.
 
-Cada reporte generado debe poder exportarse en formato PDF para asegurar su imposibilidad de modificaciones.
+*Cada reporte generado debe poder exportarse en formato PDF para asegurar su imposibilidad de modificaciones.
 
-Los reportes formato PDF deben poder compartirse con colegas mediante la API de WhatsApp. Se verifica si el contacto al que se
+*Los reportes formato PDF deben poder compartirse con colegas mediante la API de WhatsApp. Se verifica si el contacto al que se
 comparte está registrado en el sistema, y se incluye información del usuario, fecha y hora en el que fue generado.
 
-ABM institutos, anexos y extensiones áulicas, y vinculación entre ellos.
+*ABM institutos, anexos y extensiones áulicas, y vinculación entre ellos.
 
-ABM cohortes, y vinculación a los institutos.
+*ABM cohortes, y vinculación a los institutos.
 
-ABM ofertas y vinculación a los institutos.
+*ABM ofertas y vinculación a los institutos.
 
-Cada reporte generado cuenta con la posibilidad de enviarse para que, mediante inteligencia artificial, se sugieran políticas a implementar para mejorar las tasas y rendimiento de los ciclos o cohortes. Este se envía en formato CSV.
+*Cada reporte generado cuenta con la posibilidad de enviarse para que, mediante inteligencia artificial, se sugieran políticas a implementar para mejorar las tasas y rendimiento de los ciclos o cohortes. Este se envía en formato CSV.
 
 
-# Especificacion de funcionalidades por rol:
-## Rol Usuario: 
+##Especificacion de funcionalidades por rol:
+
+Rol Usuario: 
 ![Rol Usuario](https://github.com/AhumadaCeleste/DATA/assets/106411071/4bae7e6d-6805-414c-a693-02a4b950b9bc)
 
-## Rol Administrativo
+Rol Administrativo
 ![Rol Administrador](https://github.com/AhumadaCeleste/DATA/assets/106411071/caa6bd91-b034-4669-b5ad-16d1e07ee208)
 
-## Rol Director
+Rol Director
 ![Rol Director](https://github.com/AhumadaCeleste/DATA/assets/106411071/44b3bb8e-759f-44af-974d-6cc6a38c53eb)
 
-# Casos de uso.
+##CASOS DE USO.
 
-## Rol Usuario.
-### Carga Matricula - Egresados
+Rol Usuario.
+Carga Matricula - Egresados
 ![Caso de uso Usuario](https://github.com/AhumadaCeleste/DATA/assets/106411071/52089bdb-6fee-4e31-84b1-90a296c6b516)
 
-### Carga Matricula - Egresados
+Carga Matricula - Egresados
 ![Caso uso Usuario consulta oferta](https://github.com/AhumadaCeleste/DATA/assets/106411071/51223fb6-787b-4e54-aae0-0133c746ffc2)
 
-## Rol Administrador.
-### Creacion de Instituto
+ Rol Administrador.
+
+ Creacion de Instituto
 ![Caso de uso Adm  alta Inst](https://github.com/AhumadaCeleste/DATA/assets/106411071/21dd8a97-5347-4427-9e7c-fedfaf8ebec1)
 
-### ABM Oferta
+ ABM Oferta
 ![Caso de uso ABM ofertas](https://github.com/AhumadaCeleste/DATA/assets/106411071/f4b0bb68-09e9-4fd3-9991-c0e2bad0b9b5)
 
-### ABM Cohorte
+ABM Cohorte
 ![Caso de uso Adm  ABM Cohorte](https://github.com/AhumadaCeleste/DATA/assets/106411071/6ed7a426-2b5b-434a-a5b3-2fdfb32ec65d)
 
 
