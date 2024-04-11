@@ -153,7 +153,7 @@ Rol Administrativo
 Rol Director
 ![Rol Director](https://github.com/AhumadaCeleste/DATA/assets/106411071/44b3bb8e-759f-44af-974d-6cc6a38c53eb)
 
-##CASOS DE USO.
+# CASOS DE USO.
 
 Rol Usuario.
 Carga Matricula - Egresados
