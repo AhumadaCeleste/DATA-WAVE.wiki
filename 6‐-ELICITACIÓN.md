@@ -11,7 +11,7 @@ De esta desprende:
 * Cantidad de Tecnicaturas vigentes por ciclo.
 * Matricula total (todos los Institutos)
 * Matricula total por Instituto
-* Matruicula total por Tecnicatura (todos los Institutos)
+* Matruicula total por Tecnicatura ( en cada Institutos)
 * Matricula total de todos los 1°, 2° y 3° año. 
 * Porcentaje de retencion de estudiantes de cada año (abril contra julio, julio contra diciembre). 
   Ej: 1° año, matricula de abril se concidera inicial. Se compara contra matricula media( julio), y luego, la matricula media contra la matricula dinal 
@@ -20,6 +20,10 @@ De esta desprende:
 * Rendimiento de cochorte: compara ingresantes de 1° año con Egresados de cada tecnicatura por Instituto de ingresantes contra egersados.
 
 Dado a que estaran cargados los Intitutos, con localidad, departamento, oferta academica sería de mucha utilidad contar con la informacion propia del establecimiento, como Codigo de Empresa (EE), cue, domicilio, telefono. y a futuro con añadir la planta funcional.
+
+# Documentación de referencia
+En el siguiente enlace se presenta la documentación como evidencia de las tablas que elaboran para la obtención de los datos que son requeridos de manera inmediata y sin antelación. https://drive.google.com/drive/folders/1sfk_EShN1C5Vue5cSQdW7exTY_m4E2jM?usp=sharing
+
 
 
 
