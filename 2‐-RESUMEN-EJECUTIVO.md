@@ -151,19 +151,22 @@ Rol Director
 # Casos de uso
 
 Rol Usuario.
+
 Carga Matricula - Egresados
+
 ![Caso de uso Usuario](https://github.com/AhumadaCeleste/DATA/assets/106411071/52089bdb-6fee-4e31-84b1-90a296c6b516)
 
 Carga Matricula - Egresados
+
 ![Caso uso Usuario consulta oferta](https://github.com/AhumadaCeleste/DATA/assets/106411071/51223fb6-787b-4e54-aae0-0133c746ffc2)
 
- Rol Administrador.
+Rol Administrador.
 
- Creacion de Instituto
+Creacion de Instituto
 
 ![Caso de uso Adm  alta Inst](https://github.com/AhumadaCeleste/DATA/assets/106411071/21dd8a97-5347-4427-9e7c-fedfaf8ebec1)
 
- ABM Oferta
+ABM Oferta
 
 ![Caso de uso ABM ofertas](https://github.com/AhumadaCeleste/DATA/assets/106411071/f4b0bb68-09e9-4fd3-9991-c0e2bad0b9b5)
 
@@ -183,3 +186,7 @@ Matricula
 Oferta de ciclo
 
 ![Director Caso de uso oferta de ciclo ](https://github.com/AhumadaCeleste/DATA/assets/106411071/97f3f5d4-20bb-40bf-b3fb-12b156e64cf1)
+
+Rendimientos
+
+![Director Caso de uso rendimientos ](https://github.com/AhumadaCeleste/DATA/assets/106411071/875bbb1e-e28d-4dbb-aaff-29ffc2bd12e0)
