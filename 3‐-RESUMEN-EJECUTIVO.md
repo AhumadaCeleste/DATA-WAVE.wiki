@@ -138,7 +138,7 @@ comparte está registrado en el sistema, y se incluye información del usuario, 
 #Especificacion de funcionalidades por rol:
 
 Rol Usuario: 
-![Rol Usuario](https://github.com/AhumadaCeleste/DATA/assets/106411071/4bae7e6d-6805-414c-a693-02a4b950b9bc)
+![Rol Usuario](https://github.com/AhumadaCeleste/DATA/assets/106411071/70d31610-c554-426c-932a-de080fa02d56)
 
 Rol Administrativo
 ![Rol Administrador](https://github.com/AhumadaCeleste/DATA/assets/106411071/caa6bd91-b034-4669-b5ad-16d1e07ee208)
