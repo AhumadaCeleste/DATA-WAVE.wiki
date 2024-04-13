@@ -33,14 +33,11 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 
  # Roles
 DEL ROL USUARIO: 
-El rol de usuario en DAT@-WAVE tiene acceso a diversas funcionalidades que le permiten gestionar la información relacionada con la matrícula, los egresados y las cohortes educativas de manera eficiente. Entre las principales funciones disponibles para este rol se encuentran:
+El rol de usuario en DAT@-WAVE tiene acceso a diversas funcionalidades que le permiten gestionar la información relacionada con la matrícula, y los egresados realizando su carga de manera eficiente. Entre las principales funciones disponibles para este rol se encuentran:
 
 *Alta, baja y modificación de matrícula inicial, media y final: Los usuarios pueden ingresar, eliminar o actualizar la información de la matrícula de los estudiantes en diferentes momentos del ciclo lectivo, incluyendo la matrícula inicial (abril), media (julio) y final (diciembre). Esto permite mantener actualizados los registros de los estudiantes en la plataforma.
 
 *ABM de egresados: Los usuarios pueden dar de alta, baja o modificar la información de los estudiantes que han egresado de la institución educativa. Esta función es importante para mantener un registro preciso de los egresados y su desempeño académico.
-
-*Informar cuántos estudiantes cuentan con 7 turnos consecutivos para rendir y egresar: DAT@-WAVE permite a los usuarios identificar y registrar a aquellos estudiantes que cumplen con los requisitos para rendir y egresar con 7 turnos consecutivos. Esta información es crucial para gestionar de manera efectiva el proceso de egreso de los estudiantes.
-
 
 *Consultar las ofertas: Los usuarios pueden acceder a información detallada sobre las ofertas educativas disponibles, incluyendo la cantidad de ofertas por ciclo lectivo, la matrícula total por instituto y otras estadísticas relacionadas. Esto facilita la planificación y el seguimiento de las ofertas educativas en la institución.
 
@@ -89,9 +86,9 @@ DEL ROL ADMINISTRADOR:
      (habia pensado como medida de seguridad que verifique si el contacto al que se comparte esta registrado en sistema), contando coi nformacion del 
      usuario, fecha y hora en el que fue generado.
 
-*ABM institutos, anexos y extenciones aulicas, poder vincularlos entre si.
+*ABM institutos, anexos y extenciones aulicas, poder vincularlos con el Instituto Madre.
 
-*ABM cohortes, y vinnculacion a los institutos.
+*Vinculaci{on Instituto, Oferta, Cohorte.
 
 *abm ofertas y vincularlas a los intitutos
 *Cada reporte generado contara con la posibilidad de enviarse, para que mediante intelicencia artificial sugiera politicas a implementar a 
@@ -169,9 +166,10 @@ ABM Oferta
 
 ![Caso de uso ABM ofertas](https://github.com/AhumadaCeleste/DATA/assets/106411071/f4b0bb68-09e9-4fd3-9991-c0e2bad0b9b5)
 
-ABM Cohorte
+ASOCIACION Instituto, Oferta, Cohorte
 
-![Caso de uso Adm  ABM Cohorte](https://github.com/AhumadaCeleste/DATA/assets/106411071/6ed7a426-2b5b-434a-a5b3-2fdfb32ec65d)
+![Administrador caso d uso oferte- instituto- cohorte](https://github.com/AhumadaCeleste/DATA/assets/106411071/5217e28f-cd21-463c-aa1d-87bb7df2c5d6)
+
 
 Rol Director.
 Cantidad de Institutos
