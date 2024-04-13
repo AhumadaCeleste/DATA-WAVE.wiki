@@ -41,7 +41,6 @@ El rol de usuario en DAT@-WAVE tiene acceso a diversas funcionalidades que le pe
 
 *Informar cuántos estudiantes cuentan con 7 turnos consecutivos para rendir y egresar: DAT@-WAVE permite a los usuarios identificar y registrar a aquellos estudiantes que cumplen con los requisitos para rendir y egresar con 7 turnos consecutivos. Esta información es crucial para gestionar de manera efectiva el proceso de egreso de los estudiantes.
 
-*Consultar cohortes: Los usuarios pueden consultar la información de las cohortes educativas, incluyendo datos como la cantidad de estudiantes, el rendimiento académico y otras estadísticas relevantes. Esto proporciona una visión general de la composición y el desempeño de las cohortes en un determinado período de tiempo.
 
 *Consultar las ofertas: Los usuarios pueden acceder a información detallada sobre las ofertas educativas disponibles, incluyendo la cantidad de ofertas por ciclo lectivo, la matrícula total por instituto y otras estadísticas relacionadas. Esto facilita la planificación y el seguimiento de las ofertas educativas en la institución.
 
