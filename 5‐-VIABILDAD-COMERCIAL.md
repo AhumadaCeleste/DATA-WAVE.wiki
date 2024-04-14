@@ -13,7 +13,7 @@ En el mercado de herramientas de gestión de datos educativos, DAT@-WAVE se enfr
 # Estudio de Demanda
 El presente estudio de demanda tiene como objetivo principal analizar la viabilidad y aceptación de DAT@-WAVE, una herramienta especializada en la gestión de datos educativos a nivel ministerial. DAT@-WAVE surge como respuesta a las necesidades identificadas en el mercado educativo, donde la falta de herramientas integrales y especializadas dificulta la eficiencia en la generación de informes y la toma de decisiones basada en datos.
 
-En este estudio, se analizarán los beneficios adicionales que DAT@-WAVE ofrece a sus stakeholders, incluyendo al Ministro de Educación, las Direcciones Generales, inspectores, subinspectores y trabajadores de inspecciones. Además, se evaluará la aceptación del mercado a través de encuestas y entrevistas con potenciales usuarios, y se estimará la demanda potencial de la herramienta en el mercado educativo.
+En este estudio, se analizarán los beneficios adicionales que DAT@-WAVE ofrece a sus stakeholders, incluyendo al Ministro de Educación, las Direcciones Generales, inspectores, subinspectores y trabajadores de inspecciones. 
 
 Por último, se identificarán posibles barreras a la entrada que podrían dificultar la adopción de DAT@-WAVE por parte de nuevos competidores, y se propondrán estrategias para superarlas. Este estudio de demanda proporcionará información clave para respaldar la implementación de DAT@-WAVE y garantizar su éxito en el mercado educativo.
 
@@ -38,9 +38,6 @@ Este análisis de costos y beneficios será fundamental para respaldar la implem
 El desarrollo de DAT@-WAVE es un proyecto que requiere un esfuerzo considerable en términos de tiempo y dedicación. Estimamos que el tiempo necesario para completar el desarrollo de la herramienta podría ser de varios meses a tiempo parcial o varios meses a tiempo completo. A pesar de la complejidad del proyecto, el costo asociado con su desarrollo es de 0, ya que está siendo desarrollado por un estudiante como parte de su formación académica.
 
 Durante el estudio de campo realizado, se identificaron varias necesidades específicas del mercado educativo que actualmente no están siendo cubiertas por las soluciones existentes. Entre estas necesidades se encuentran la falta de herramientas integrales y especializadas para la gestión de datos educativos a nivel ministerial, así como la necesidad de mejorar la eficiencia en la generación de informes y la toma de decisiones basada en datos. DAT@-WAVE se posiciona como una solución única y especializada que aborda estas necesidades, ofreciendo una plataforma integral y fácil de usar para la gestión de datos educativos.
-
-Evaluación de la aceptación del mercado:
-Se realizaron encuestas y entrevistas con potenciales usuarios de DAT@-WAVE (stakeholders) para evaluar su nivel de interés y disposición para adoptar la herramienta. Los resultados indicaron un alto nivel de interés en DAT@-WAVE, especialmente debido a su capacidad para mejorar la eficiencia en la generación de informes y la toma de decisiones, así como su enfoque específico en las necesidades del sector educativo.
 
 Estimación de la demanda potencial:
 Basándonos en la información recopilada en el estudio de campo y en otros datos relevantes, estimamos que la demanda potencial de DAT@-WAVE en el mercado educativo es significativa. Considerando el tamaño del mercado y el potencial de crecimiento de la herramienta, DAT@-WAVE tiene la oportunidad de convertirse en una solución líder en la gestión de datos educativos a nivel ministerial.
