@@ -9,7 +9,7 @@ Capacitación: Incluye capacitación para el personal encargado de la carga de i
 
 ## Limitaciones
 A pesar de sus funcionalidades, DAT@-WAVE tiene algunas limitaciones importantes que se deben tener en cuenta:
-
 Integración con sistemas existentes: DAT@-WAVE puede enfrentar desafíos en la integración con sistemas educativos existentes, lo que podría requerir modificaciones adicionales.
 Capacitación del personal: Aunque se proporciona capacitación, la efectividad de la misma depende en gran medida de la disposición y habilidades del personal.
 Requerimientos técnicos: El uso óptimo de DAT@-WAVE requiere acceso a internet y dispositivos compatibles, lo que podría limitar su accesibilidad en áreas con baja conectividad.
+Los reportes serán estaticos según los especificados en la documentación.
