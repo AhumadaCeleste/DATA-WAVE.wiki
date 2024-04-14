@@ -31,6 +31,14 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 
 *Mejora en la gestión educativa: Estas funcionalidades fortalecen la capacidad de DAT@-WAVE para ofrecer una gestión educativa eficiente y efectiva, mejorando la calidad de la educación y el éxito de los estudiantes.
 
+# Mapa 
+![Mapa App](https://github.com/AhumadaCeleste/DATA/assets/106411071/1c3d6e7a-8cdf-4076-bd18-14bc24b3dd3c)
+
+La aplicación cuenta con tres roles distintos. El primero es el administrador, quien tiene la capacidad de crear, editar y eliminar las ofertas, que representan los planes de estudios. Además, puede crear Institutos, los cuales cuentan con un código de empresa, localidad (que puede ser sede, anexo o extensión áulica), y pueden asociarse con otros institutos. Estos Institutos también están vinculados a un departamento.
+
+El administrador asignará ofertas a los Institutos correspondientes, permitiéndoles contar con un primer, segundo o tercer año de la oferta. Por otro lado, el rol de usuario podrá acceder a las ofertas de cada Instituto y cargar la matrícula inicial, media, final y los egresados. Estos datos variados permitirán al Rol Director, así como al Administrador, generar informes detallados. En estos informes se podrá consultar la cantidad de ofertas por departamento, la matrícula total, la tasa de retención de estudiantes durante el ciclo, el rendimiento de la cohorte, y otros datos relevantes para la toma de decisiones, además de permitir realizar consultas con la IA sobre posibles politicas a implementar para mejorar las trayectorias como asi tambien compartir reportes vias WhatsApp.
+
+
  # Roles
 DEL ROL USUARIO: 
 El rol de usuario en DAT@-WAVE tiene acceso a diversas funcionalidades que le permiten gestionar la información relacionada con la matrícula, y los egresados realizando su carga de manera eficiente. Entre las principales funciones disponibles para este rol se encuentran:
