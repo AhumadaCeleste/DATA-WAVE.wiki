@@ -32,7 +32,7 @@ Todas estas funcionalidades harán de DAT@-WAVE una herramienta funcional y elem
 *Mejora en la gestión educativa: Estas funcionalidades fortalecen la capacidad de DAT@-WAVE para ofrecer una gestión educativa eficiente y efectiva, mejorando la calidad de la educación y el éxito de los estudiantes.
 
 # Mapa 
-![Mapa App](https://github.com/AhumadaCeleste/DATA/assets/106411071/1c3d6e7a-8cdf-4076-bd18-14bc24b3dd3c)
+![Mapa App](https://github.com/AhumadaCeleste/DATA/assets/106411071/f9a23b84-36eb-47fe-b16e-1acfd26041d3)
 
 La aplicación cuenta con tres roles distintos. El primero es el administrador, quien tiene la capacidad de crear, editar y eliminar las ofertas, que representan los planes de estudios. Además, puede crear Institutos, los cuales cuentan con un código de empresa, localidad (que puede ser sede, anexo o extensión áulica), y pueden asociarse con otros institutos. Estos Institutos también están vinculados a un departamento.
 
