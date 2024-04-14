@@ -36,38 +36,31 @@ DEL ROL USUARIO:
 El rol de usuario en DAT@-WAVE tiene acceso a diversas funcionalidades que le permiten gestionar la información relacionada con la matrícula, y los egresados realizando su carga de manera eficiente. Entre las principales funciones disponibles para este rol se encuentran:
 
 *Alta, baja y modificación de matrícula inicial, media y final: Los usuarios pueden ingresar, eliminar o actualizar la información de la matrícula de los estudiantes en diferentes momentos del ciclo lectivo, incluyendo la matrícula inicial (abril), media (julio) y final (diciembre). Esto permite mantener actualizados los registros de los estudiantes en la plataforma.
+https://github.com/AhumadaCeleste/DATA/issues/16#issue-2241633523
+https://github.com/AhumadaCeleste/DATA/issues/17#issue-2241637075
+https://github.com/AhumadaCeleste/DATA/issues/18#issue-2241642448
 
 *ABM de egresados: Los usuarios pueden dar de alta, baja o modificar la información de los estudiantes que han egresado de la institución educativa. Esta función es importante para mantener un registro preciso de los egresados y su desempeño académico.
+https://github.com/AhumadaCeleste/DATA/issues/19#issue-2241685897
 
-*Consultar las ofertas: Los usuarios pueden acceder a información detallada sobre las ofertas educativas disponibles, incluyendo la cantidad de ofertas por ciclo lectivo, la matrícula total por instituto y otras estadísticas relacionadas. Esto facilita la planificación y el seguimiento de las ofertas educativas en la institución.
+*Consultar las ofertas: Los usuarios pueden acceder a información detallada sobre las ofertas educativas disponibles, incluyendo la cantidad de ofertas por ciclo lectivo, la matrícula total por instituto. Esto facilita la planificación y el seguimiento de las ofertas educativas en la institución.
+https://github.com/AhumadaCeleste/DATA/issues/32#issue-2241821077
 
 DEL ROL ADMINISTRADOR: 
-* Generación de reporte "Total Institutos": Mostrara el numero total de Institutos incluyendo "Sedes", "Anexos" y "Extensiones áulicas" con un listado 
-   de los contabilizados en el mismo.
+*Generación de reporte "Total Institutos": Permite ver el número total de institutos, incluyendo sedes, anexos y extensiones áulicas o filtrando por esas caracteristicas, con un listado detallado de los contabilizados en el sistema.
+https://github.com/AhumadaCeleste/DATA/issues/35#issue-2242102038
 
-* Generación de reporte "Total institutos Sedes": Mostrara el numero total de Institutos sedes, con un listado de los contabilizados en el mismo.
+*Generación de reporte "Matrícula por Período": Muestra la matrícula inicial (MI), matrícula media (MM) o matrícula final (MF) de todos los institutos para obtener una visión general del estado de la matrícula en el sistema enseñando la tasa de retención de estudiantes durante el avance de ella.
+https://github.com/AhumadaCeleste/DATA/issues/32#issue-2241821077
 
-* Generación de reporte "Total institutos Anexos": Mostrara el numero total de Institutos anexos, con un listado de los contabilizados en el mismo.
+*Generación de reporte "Matrícula Total por Instituto": Muestra el número total de estudiantes de todos los institutos en 1°, 2° y 3° año, con un listado detallado de las ofertas, cantidad de estudiantes, tipo de apertura en cada una de ellas organizadas por departamento.
+https://github.com/AhumadaCeleste/DATA/issues/33#issue-2241824050
 
-* Generación de reporte "Total institutos Extensiones Áulicas": Mostrara el numero total de extenciones áulicas, con un listado de los contabilizados 
-   en el mismo.
+*Generación de reporte "Ofertas X Departamento": Muestra las ofertas  e institutos organizadas por deprtamento indicando el tipo de apertura.
+https://github.com/AhumadaCeleste/DATA/issues/35#issue-2242102038
 
-* Generación de reporte "Cantidad de ofertas por ciclo":  Mostrara el numero total de tecnicaturas ofertadas, con un listado de los contabilizados en 
-   el mismo organizadas por Departamentos e informara el tipo de apertura: a termino, Permanente.
-
-* Generación de reporte "Matricula Total por Instituto": Permitira Seleccionar todos o un Instituto en particular mostrando el numero de estudiantes, de 1°, 2° y 3° año, con un listado de la ofertas.
-
-* Generación de reporte "Ofertas por Departamento" Muestra la cantidad de ofertas académicas, los institutos en los que se ofrecen, organizadas por departamento y el tipo de apertura para tener un registro detallado de las ofertas académicas disponibles en cada departamento y su modalidad de apertura.
-
-* Generación de reporte "Tasa de retención inicial": Mostrara el porcentajes de estudiantes que se concerban. Esto tomara como parametros matricula de 
-   1° año inicial (matricula de abril) y la comparara con la matricula de 1° año matricula media (matricula de julio). Lo mismo con 2° y 3° año.
-
-* Generación de reporte "Tasa de retención final": Mostrara el porcentajes de estudiantes que se concerban. Esto tomara como parametros matricula de 
-   1° año media (matricula de julio) y la comparara con la matricula de 1° año matricula final (matricula de diciembre). Lo mismo con 2° y 3° año.
-
-*Generación de reporte "Rendimiento de ciclo": Mostrara el porcentajes de estudiantes que se concerban. Esto tomara como parametros matricula de 1° 
-    año inicial (matricula de abril) y la comparara con la matricula de 1° año matricula final (matricula de diciembre). Lo mismo con 2° y 3° año.
-
+*Generación de reporte "Rendimiento de cohorte": Muestra el porcentaje de estudiantes que se conservan luego de comparar la matrícula inicial de 1° año (abril) con la final de 3° año (diciembre). Informa la cantidad de estudiantes Egresados. También informa si la cohorte es de apertura: a término o permanente.
+https://github.com/AhumadaCeleste/DATA/issues/36#issue-2242107289
 *Generación de reporte "Egresados": Mostrara la cantidad de egresados por cohorte de cada tecnicatura ofrecida en un Instituto. 
 
 *Generación de reporte "Rendimiento de cohorte": Mostrara el porcentajes de estudiantes que se concerban luego de compara la matricula de 
@@ -85,41 +78,38 @@ DEL ROL ADMINISTRADOR:
      usuario, fecha y hora en el que fue generado.
 
 *ABM institutos, anexos y extenciones aulicas, poder vincularlos con el Instituto Madre.
+https://github.com/AhumadaCeleste/DATA/issues/25#issue-2241713452
 
-*Vinculaci{on Instituto, Oferta, Cohorte.
+*Vinculación Instituto, Oferta, Cohorte.
+https://github.com/AhumadaCeleste/DATA/issues/30#issue-2241778060
 
-*abm ofertas y vincularlas a los intitutos
+*ABM ofertas y vincularlas a los intitutos
 *Cada reporte generado contara con la posibilidad de enviarse, para que mediante intelicencia artificial sugiera politicas a implementar a 
-    fin de mejorar las tasas y rendimiento de los ciclos o cohortes. Este se enviara mediante formato CSV.
+fin de mejorar las tasas y rendimiento de los ciclos o cohortes. Este se enviara mediante formato CSV.
+https://github.com/AhumadaCeleste/DATA/issues/27#issue-2241739408
+https://github.com/AhumadaCeleste/DATA/issues/28#issue-2241769557
+https://github.com/AhumadaCeleste/DATA/issues/29#issue-2241771601
 
 Previstos en caso de alcanzar disponer de tiempo en el sprint final: 
     -Cada reporte debe informar al usuario si los datos sufrieron alguna modificación y la causa de ello. 
      Reporte de eventos.
 
 DEL ROL DIRECTOR:  
-*Generación de reporte "Total Institutos": Muestra el número total de institutos, incluyendo sedes, anexos y extensiones áulicas, con un listado detallado de los contabilizados en el sistema.
+*Generación de reporte "Total Institutos": Permite ver el número total de institutos, incluyendo sedes, anexos y extensiones áulicas o filtrando por esas caracteristicas, con un listado detallado de los contabilizados en el sistema.
+https://github.com/AhumadaCeleste/DATA/issues/35#issue-2242102038
 
-*Generación de reporte "Total institutos Sedes": Muestra el número total de institutos sedes, con un listado detallado de los contabilizados en el sistema.
+*Generación de reporte "Matrícula por Período": Muestra la matrícula inicial (MI), matrícula media (MM) o matrícula final (MF) de todos los institutos para obtener una visión general del estado de la matrícula en el sistema enseñando la tasa de retención de estudiantes durante el avance de ella.
+https://github.com/AhumadaCeleste/DATA/issues/32#issue-2241821077
 
-*Generación de reporte "Total institutos Anexos": Muestra el número total de institutos anexos, con un listado detallado de los contabilizados en el sistema.
+*Generación de reporte "Matrícula Total por Instituto": Muestra el número total de estudiantes de todos los institutos en 1°, 2° y 3° año, con un listado detallado de las ofertas, cantidad de estudiantes, tipo de apertura en cada una de ellas organizadas por departamento.
+https://github.com/AhumadaCeleste/DATA/issues/33#issue-2241824050
 
-*Generación de reporte "Total institutos Extensiones Áulicas": Muestra el número total de extensiones áulicas, con un listado detallado de los contabilizados en el sistema.
+*Generación de reporte "Ofertas X Departamento": Muestra las ofertas  e institutos organizadas por deprtamento indicando el tipo de apertura.
+https://github.com/AhumadaCeleste/DATA/issues/35#issue-2242102038
 
-*Generación de reporte "Cantidad de ofertas por ciclo": Muestra el número total de tecnicaturas ofertadas, con un listado detallado de los contabilizados en el sistema e informa el tipo de apertura: a término, permanente, etc.
+*Generación de reporte "Rendimiento de cohorte": Muestra el porcentaje de estudiantes que se conservan luego de comparar la matrícula inicial de 1° año (abril) con la final de 3° año (diciembre). Informa la cantidad de estudiantes Egresados. También informa si la cohorte es de apertura: a término o permanente.
+https://github.com/AhumadaCeleste/DATA/issues/36#issue-2242107289
 
-*Generación de reporte "Matrícula Total": Muestra el número total de estudiantes de todos los institutos en 1°, 2° y 3° año, con un listado detallado de la cantidad total por instituto.
-
-*Generación de reporte "Matrícula Total por Instituto": Muestra el número total de estudiantes de todos los institutos en 1°, 2° y 3° año, con un listado detallado de las ofertas y cantidad de estudiantes en cada una de ellas.
-
-*Generación de reporte "Tasa de retención inicial": Muestra el porcentaje de estudiantes que se conservan, comparando la matrícula de 1° año inicial (abril) con la matrícula de 1° año media (julio). Lo mismo para 2° y 3° año.
-
-*Generación de reporte "Tasa de retención final": Muestra el porcentaje de estudiantes que se conservan, comparando la matrícula de 1° año media (julio) con la matrícula de 1° año final (diciembre). Lo mismo para 2° y 3° año.
-
-*Generación de reporte "Rendimiento de ciclo": Muestra el porcentaje de estudiantes que se conservan, comparando la matrícula de 1° año inicial (abril) con la matrícula de 1° año final (diciembre). Lo mismo para 2° y 3° año.
-
-*Generación de reporte "Egresados": Muestra la cantidad de egresados por cohorte de cada tecnicatura ofrecida en un instituto.
-
-*Generación de reporte "Rendimiento de cohorte": Muestra el porcentaje de estudiantes que se conservan luego de comparar la matrícula inicial de 1° año (abril) con la final de 3° año (diciembre). Informa la cantidad de estudiantes que aún cuentan con la posibilidad de rendir en los próximos siete turnos para finalmente egresar. También informa si la cohorte es de apertura: a término o permanente.
 
 *Cada reporte debe contar con un membrete de la fecha y hora en el que fue emitido.
 
