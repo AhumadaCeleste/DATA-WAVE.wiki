@@ -53,13 +53,11 @@ DEL ROL ADMINISTRADOR:
    en el mismo.
 
 * Generación de reporte "Cantidad de ofertas por ciclo":  Mostrara el numero total de tecnicaturas ofertadas, con un listado de los contabilizados en 
-   el mismo e informara el tipo de apertura: a termino, Permanente.
+   el mismo organizadas por Departamentos e informara el tipo de apertura: a termino, Permanente.
 
-* Generación de reporte "Matricula Total":  Mostrara el numero total de estudiantes, de todos los institutos 1°, 2° y 3° año, con un listado de la 
-   cantidad total por Instituto.
+* Generación de reporte "Matricula Total por Instituto": Permitira Seleccionar todos o un Instituto en particular mostrando el numero de estudiantes, de 1°, 2° y 3° año, con un listado de la ofertas.
 
-* Generación de reporte "Matricula Total por Instituto":  Mostrara el numero total de estudiantes, de todos los institutos 1°, 2° y 3° año, con un 
-   listado de la ofertas y cantidad de estudiantes en cada una de ellas.
+* Generación de reporte "Ofertas por Departamento" Muestra la cantidad de ofertas académicas, los institutos en los que se ofrecen, organizadas por departamento y el tipo de apertura para tener un registro detallado de las ofertas académicas disponibles en cada departamento y su modalidad de apertura.
 
 * Generación de reporte "Tasa de retención inicial": Mostrara el porcentajes de estudiantes que se concerban. Esto tomara como parametros matricula de 
    1° año inicial (matricula de abril) y la comparara con la matricula de 1° año matricula media (matricula de julio). Lo mismo con 2° y 3° año.
