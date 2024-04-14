@@ -59,15 +59,15 @@ https://github.com/AhumadaCeleste/DATA/issues/33#issue-2241824050
 *Generación de reporte "Ofertas X Departamento": Muestra las ofertas  e institutos organizadas por deprtamento indicando el tipo de apertura.
 https://github.com/AhumadaCeleste/DATA/issues/35#issue-2242102038
 
-*Generación de reporte "Rendimiento de cohorte": Muestra el porcentaje de estudiantes que se conservan luego de comparar la matrícula inicial de 1° año (abril) con la final de 3° año (diciembre). Informa la cantidad de estudiantes Egresados. También informa si la cohorte es de apertura: a término o permanente.
+*Generación de reporte "Rendimiento de cohorte": Mostrara el porcentajes de estudiantes que se concerban luego de compara la matricula de 
+estudiantes inicial de 1° año (abril), con la final de 3° año (diciembre). Al cargar este dato se podra incoorporar un campo que especifique la 
+cantidad de estudiantes que aun cuentan con la posibilidad de rendir en los proximos correspondientes siete turnos, que se permite, para que el 
+estudiante finalmente egrese. Esto arrojara informacion relevante sobre si lo estudiantes concluyen en tiempo esperado sus estudios o no. También 
+informara si la cohorte es de apertura: a termino o Permanente.
 https://github.com/AhumadaCeleste/DATA/issues/36#issue-2242107289
 *Generación de reporte "Egresados": Mostrara la cantidad de egresados por cohorte de cada tecnicatura ofrecida en un Instituto. 
 
-*Generación de reporte "Rendimiento de cohorte": Mostrara el porcentajes de estudiantes que se concerban luego de compara la matricula de 
-    estudiantes inicial de 1° año (abril), con la final de 3° año (diciembre). Al cargar este dato se podra incoorporar un campo que especifique la 
-    cantidad de estudiantes que aun cuentan con la posibilidad de rendir en los proximos correspondientes siete turnos, que se permite, para que el 
-    estudiante finalmente egrese. Esto arrojara informacion relevante sobre si lo estudiantes concluyen en tiempo esperado sus estudios o no. También 
-    informara si la cohorte es de apertura: a termino o Permanente.
+
 
 *Cada reporte debe contar con un membrete de la fecha y hora en el que el mismo fue emitido.  
 
