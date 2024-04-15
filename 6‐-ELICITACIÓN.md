@@ -4,6 +4,7 @@ Pese a mi conocimiento en lo que refiere a la nececidad, elaboro una entrevista 
 
 ## Entrevista: 
  Planificación:
+
 ![Entrevista parte1](https://github.com/AhumadaCeleste/DATA/assets/106411071/96d0a8fa-9432-46f9-a1ff-d886ebf3f791)
 ![Entrevista parte 2](https://github.com/AhumadaCeleste/DATA/assets/106411071/bcc9d51b-32b9-4930-be6d-853a28b62106)
 ![Entrevista parte 3](https://github.com/AhumadaCeleste/DATA/assets/106411071/77fe3780-01c6-4ea0-86bf-8979b340cf0f)
