@@ -3,11 +3,19 @@ Es cotidiana la solictud de datos por parte de autoridades a nivel ministerial q
 Pese a mi conocimiento en lo que refiere a la nececidad, elaboro una entrevista a fine de captar diferentes nociones respecto a las nececidades.
 
 ## Entrevista: 
-
+ Planificación:
 ![Entrevista parte1](https://github.com/AhumadaCeleste/DATA/assets/106411071/96d0a8fa-9432-46f9-a1ff-d886ebf3f791)
 ![Entrevista parte 2](https://github.com/AhumadaCeleste/DATA/assets/106411071/bcc9d51b-32b9-4930-be6d-853a28b62106)
 ![Entrevista parte 3](https://github.com/AhumadaCeleste/DATA/assets/106411071/77fe3780-01c6-4ea0-86bf-8979b340cf0f)
 
+Viculo a Entrevista:
+https://drive.google.com/file/d/1Mj_SppIo4Jd9VseCcuwORpHZItYqE08M/view?usp=drive_link
+
+Durante la entrevista, participaron tres empleados de inspección técnica superior: Giselle Maero, Soledad Guirardi y Lorena Guirardi. Durante la conversación, mencionaron que utilizan sistemas de gobierno como el de autogestión o la plataforma de sistema gestión para algunas operaciones específicas, pero ninguno de estos sistemas brinda apoyo administrativo para el desarrollo de sus funciones diarias. Explicaron que cada vez que necesitan realizar alguna función que no está cubierta por esos sistemas, deben recurrir a diferentes archivos de Excel alojados en la nube para acceder a información dispersa. Esto se ha convertido en un problema debido al uso de diferentes drives para gestionar la capacidad de almacenamiento.
+
+Identificaron múltiples necesidades que serán abordadas en etapas subsiguientes, priorizando las más urgentes. Consideran urgente abordar estas necesidades debido a que la falta de información requerida diariamente interrumpe sus tareas habituales, dificultando el desarrollo normal de la jornada laboral. 
+
+## Revisión de Documentación
 Se efectua una revisión profunda de los informes elevados a fin de observar la información que suele ser requerida.
 De esta desprende:
 * Cantidad de Institutos.
@@ -23,6 +31,7 @@ De esta desprende:
   de Diciembre  
 * Total de egresados.
 * Rendimiento de cochorte: compara ingresantes de 1° año con Egresados de cada tecnicatura por Instituto de ingresantes contra egersados.
+
 
 Dado a que estaran cargados los Intitutos, con localidad, departamento, oferta academica sería de mucha utilidad contar con la informacion propia del establecimiento, como Codigo de Empresa (EE), cue, domicilio, telefono. y a futuro con añadir la planta funcional.
 
