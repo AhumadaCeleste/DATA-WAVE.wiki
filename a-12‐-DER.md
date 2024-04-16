@@ -8,4 +8,4 @@ Creación del modelo DER utilizando herramientas adecuadas, como diagramas de en
 ![DER](https://github.com/AhumadaCeleste/DATA/assets/106411071/bc57a2e4-c277-4225-a205-6c45f381a1e2)
 
 
-Este diagrama permite visualizar de manera clara y concisa la estructura de la base de datos, incluyendo las entidades, sus atributos y las relaciones entre ellas, lo que facilita el diseño y la implementación del sistema.ión.
+Este diagrama permite visualizar de manera clara y concisa la estructura de la base de datos, incluyendo las entidades, sus atributos y las relaciones entre ellas, lo que facilita el diseño y la implementación del sistema.
