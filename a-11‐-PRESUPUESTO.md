@@ -61,15 +61,7 @@ Días estimados: 4 días / HORAS: 3 = ### 12 horas
 #US 018 DIRECTOR / ADMINISTRADOR: Reporte Cantidad de ofertas del ciclo
 Días estimados: 4 días / HORAS: 3 = ### 12 horas
 
-42 días
-168 horas 
+***
 
-días juornada completa = 21
-costo mes estimado= $ 1,000,000.00
+![Presupuesto](https://github.com/AhumadaCeleste/DATA/assets/106411071/37876e77-cf68-4427-bb2c-01ed980d6a81)
 
-26 días jornada de 8hs.
-total Real= $810,000.00
-
-
-
-Se estima que luego habrá acciones tendientes a hacer el deploy y etc.
