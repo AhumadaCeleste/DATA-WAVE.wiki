@@ -6,7 +6,6 @@ Establecimiento de las relaciones entre las entidades.
 Creación del modelo DER utilizando herramientas adecuadas, como diagramas de entidad-relación.
 
 
-![DER](https://github.com/AhumadaCeleste/DATA/assets/106411071/386e9741-6e1a-478e-bdfa-1601bb737a60)
-
+[Der DATA-WAVE.pdf](https://github.com/AhumadaCeleste/DATA/files/15081876/Der.DATA-WAVE.pdf)
 
 Este diagrama permite visualizar de manera clara y concisa la estructura de la base de datos, incluyendo las entidades, sus atributos y las relaciones entre ellas, lo que facilita el diseño y la implementación del sistema.
