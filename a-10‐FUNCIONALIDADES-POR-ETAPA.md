@@ -7,7 +7,7 @@ El modelo de datos ya ha sido creado y a partir de él se ha generado la base de
 
 Se inicia el 24/04 las asignaciones de tareas, teniendo ya creadoa el la BD, con sus correspondientes relaciones
 
-: Rutas Backend: GET, POST, PUT, DELET, de Institutos, Ofertas, Roles, Matricula, Egresados.
+#US 000 BACKEN RUTAS: Rutas Backend: GET, POST, PUT, DELET, de Institutos, Ofertas, Roles, Matricula, Egresados.
 #US 012 ADMINISTRADOR : Creación de Oferta
 #US 011 ADMINISTRADOR : Creación de Instituto Anexo, o Extensión Áulica
 #US 010 ADMINISTRADOR : creación de Instituto
