@@ -1,6 +1,6 @@
 ## Funcionalidades del Proyecto
 
-Estas son las funcionalidades del proyecto ordenadas por orden de prioridad. 
+Estas son las funcionalidades del proyecto ordenadas por orden de prioridad y con referncia a la Issue. 
 
 ## Modelo de Datos
 El modelo de datos ya ha sido creado y a partir de él se ha generado la base de datos en MySQL con las correspondientes relaciones entre las tablas. 
