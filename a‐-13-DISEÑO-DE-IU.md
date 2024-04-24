@@ -1,3 +1,5 @@
+EN CONTRUCCIÓN
+
 Estos colores fueron seleccionados para Data Wave por varias razones:
 
 Mint Green (#bee9e8ff): Este color transmite frescura, claridad y serenidad. En el contexto de Data Wave, sugiere una sensación de organización y eficiencia, ideal para una herramienta de gestión de datos.
