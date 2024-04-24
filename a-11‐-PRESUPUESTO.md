@@ -47,13 +47,17 @@ Servicio Post Venta
 
 ## Soporte técnico y post venta de software:
 
-## Forma de Comunicación: El cliente debera contactarse mediante el tel: 3512025742 o via email a soportedtawave@gmail.com.
+## Forma de Comunicación
+El cliente debera contactarse mediante el tel: 3512025742 o via email a soportedtawave@gmail.com.
 
-## Tiempo de respuesta pactado: El cliente debe recibir una respuesta dentro de las 24 horas. Se respetaran los tiempos pactados de respuesta y resolución, categorizados lo requerido por prioridad.
+## Tiempo de respuesta pactado
+El cliente debe recibir una respuesta dentro de las 24 horas. Se respetaran los tiempos pactados de respuesta y resolución, categorizados lo requerido por prioridad.
 
-## Soporte técnico: Se brindará capacitación al cliente para que comunique los problemas con el mejor detalle posible, con capturas de pantalla si es necesario.
+## Soporte técnico
+Se brindará capacitación al cliente para que comunique los problemas con el mejor detalle posible, con capturas de pantalla si es necesario.
 
-## Atencion al cliente: Este será atendido por el agente: Ahumada María Celeste
+## Atencion al cliente
+Este será atendido por el agente: Ahumada María Celeste
 
 ![Presupuesto](https://github.com/AhumadaCeleste/DATA/assets/106411071/f74dabd7-ba26-4b04-beae-2f1e9116b92a)
 
