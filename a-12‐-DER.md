@@ -5,8 +5,6 @@ Definición de los atributos de cada entidad.
 Establecimiento de las relaciones entre las entidades.
 Creación del modelo DER utilizando herramientas adecuadas, como diagramas de entidad-relación.
 
-
-[Der DATA-WAVE.pdf](https://github.com/AhumadaCeleste/DATA/files/15154565/Der.DATA-WAVE.pdf)
-
+![DER](https://github.com/AhumadaCeleste/DATA/assets/106411071/7266d7d5-8cd5-40ba-89de-d2e61518ff55)
 
 Este diagrama permite visualizar de manera clara y concisa la estructura de la base de datos, incluyendo las entidades, sus atributos y las relaciones entre ellas, lo que facilita el diseño y la implementación del sistema.
