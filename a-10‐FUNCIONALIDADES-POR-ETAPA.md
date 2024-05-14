@@ -7,41 +7,39 @@ El modelo de datos ya ha sido creado y a partir de él se ha generado la base de
 
 Se inicia el 24/04 las asignaciones de tareas, teniendo ya creadoa el la BD, con sus correspondientes relaciones
 
-#US 000 BACKEN RUTAS: Rutas Backend: GET, POST, PUT, DELET, de Institutos, Ofertas, Roles, Matricula, Egresados.
+ BACKEN RUTAS: Rutas Backend: GET, POST, PUT, DELET, de Institutos, Ofertas, Roles, Matricula, Egresados.
 
-#US 012 ADMINISTRADOR : Creación de Oferta
+ LOGUIN ACCESO ROLES 
 
-#US 011 ADMINISTRADOR : Creación de Instituto Anexo, o Extensión Áulica
+ BASE DE DATOS 
 
-#US 010 ADMINISTRADOR : creación de Instituto
+ CRUD DE OFERTAS
 
-#US 015 ADMINISTRADOR : Asociar oferta, Instituto, Cohorte
+ CRUD DE INSTITUTOS
 
-#US 014 ADMINISTRADOR : Eliminar Oferta
+ PAGINA INICIO
 
-#US 013 ADMINISTRADOR : Editar Oferta
+ PAGINA HOME INSPECTOR
 
-#US 008 USUARIO: formulario de carga de Egresados
+ PAGINA HOME DIRECTOR
 
-#US 006 USUARIO: eliminar egresados
+ PAGINA HOME SECRETARIO
 
-#US 005 USUARIO: editar egresados
+ CRUD OFERTA POR INSTITUTO
 
-#US 003 USUARIO: eliminar la carga
+ CRUD EGRESADOS
 
-#US 002 USUARIO: editar carga matricula
+ CRUD MATRICULA
 
-#US 001 USUARIO: cargar matricula
+ REPORTE MATRICULA POR INSTITUTO
 
-#US 019 DIRECTOR / ADMINISTRADOR: Reporte Matrícula por Período para Todos los Institutos
+ DIRECTOR / ADMINISTRADOR: Reporte Cantidad de Institutos
 
-#US 016 DIRECTOR / ADMINISTRADOR: Reporte Cantidad de Institutos
+ REPORTE Reporte Ofertas x Departamento
 
-#US 017 DIRECTOR / ADMINISTRADOR: Reporte Ofertas x Departamento
+ DIRECTOR / ADMINISTRADOR: Reporte Cantidad de Institutos
 
-#US 020 DIRECTOR / ADMINISTRADOR: Rendimientos
-
-#US 018 DIRECTOR / ADMINISTRADOR: Reporte Cantidad de ofertas del ciclo
+ DIRECTOR / ADMINISTRADOR: Reporte Cantidad de ofertas del ciclo
 
 Se estima que luego habrá acciones tendientes a hacer el deploy y etc.
 
