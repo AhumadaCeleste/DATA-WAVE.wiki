@@ -4,7 +4,7 @@ Los objetivos principales de DAT@-WAVE son:
 
 Proporcionar informes detallados y objetivos sobre la educación para facilitar la toma de decisiones informadas.
 Integrar inteligencia artificial para ofrecer sugerencias personalizadas que promuevan la retención estudiantil.
-Permitir a los usuarios compartir los reportes generados mediante la aplicación de WhatsApp de forma rápida y sencilla.
+
 Desarrollarse siguiendo las directrices del estándar IEEE 830 para garantizar su comprensión, medición y verificación a lo largo de su ciclo de vida.
 
 
@@ -23,6 +23,4 @@ https://github.com/AhumadaCeleste/DATA/discussions
  * Utilizare ramas por tareas. Una vez creada la tarea y el participante se la asigna, se abre una rama de la misma.
  Una vez finalizada la tarea se hace el pull request a Dev para su revisión y aprobación.
 
- * Una vez por semana ejecutare reviciones para evaluar los avances (Weekly Sprint).
-
- * Al cierre de cada sprint, una vez finalizado con todo lo requerido, se hace el merge a la rama Main.
+ * Una vez por semana se ejecutara reviciones para evaluar los avances (Weekly Sprint).
